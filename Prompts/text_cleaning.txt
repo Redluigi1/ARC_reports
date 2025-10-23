@@ -1,0 +1,1 @@
+Clean up the text in the provided JSONs. The paragraph fields have errors from OCR, like typos, extra spaces, and grammatical mistakes. Please fix these without changing the meaning of the paragraphs. Also, remove the components and relations keys from each JSON object.

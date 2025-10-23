@@ -1,0 +1,389 @@
+[
+  {
+    "id": "paragraph_139",
+    "paragraph": "Unfortunately, the institution of Programme Advisers, though well conceived, has not worked in the manner as originally intended. There have been several reasons for this. There has been a very high turn-over of officers occupying this position. Since 1952, 18 persons have worked as Programme Advisers and many of them hardly for two years. Sometimes, the position of Programme Advisers has been used as a stop-gap arrangement. Not infrequently officers have tended to leave these posts as soon as they were able to get equivalent or higher assignments in an administrative department or Ministry. The original intention that the Programme Advisers would tour the States under their charge for about 15 days in a month has not also been borne out in practice.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 15,
+        "end": 128,
+        "span": "the institution of Programme Advisers, though well conceived, has not worked in the manner as originally intended"
+      },
+      {
+        "type": "Premise",
+        "start": 172,
+        "end": 245,
+        "span": "There has been a very high turn-over of officers occupying this position."
+      },
+      {
+        "type": "Premise",
+        "start": 446,
+        "end": 597,
+        "span": "officers have tended to leave these posts as soon as they were able to get equivalent or higher assignments in an administrative department or Ministry"
+      },
+      {
+        "type": "Premise",
+        "start": 599,
+        "end": 759,
+        "span": "The original intention that the Programme Advisers would tour the States under their charge for about 15 days in a month has not also been borne out in practice"
+      },
+      {
+        "type": "Premise",
+        "start": 246,
+        "end": 340,
+        "span": "Since 1952, 18 persons have worked as Programme Advisers and many of them hardly for two years"
+      },
+      {
+        "type": "Premise",
+        "start": 342,
+        "end": 427,
+        "span": "Sometimes, the position of Programme Advisers has been used as a stop-gap arrangement"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 5,
+        "tail": 1
+      }
+    ]
+  },
+  
+  {
+    "id": "paragraph_67",
+    "paragraph": "The existing arrangements in the Ministries for attending to work connected with planning are far from satisfactory. As we expect the Ministries to assume the responsibility of detailed planning within their sectors, it is necessary that work of planning in each Ministry is looked after by a separate cell specifically constituted for the purpose.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 115,
+        "span": "The existing arrangements in the Ministries for attending to work connected with planning are far from satisfactory"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_155",
+    "paragraph": "The existing arrangements in the Planning Commission for this purpose are inadequate. The Commission created a separate Progress Unit in 1959, which was placed under the charge of a Director. However, this Unit was made a part of the Plan Coordination Section of the Planning Commission. As the Director of the Progress Unit had also to function as the Director of the Plan Coordination Section, the work of Progress reporting failed to receive the attention it deserved. Furthermore, there are no arrangements at present for regular flow of information. The data for the purpose of progress reports are obtained ad hoc from the Central Ministries and the State Governments. On the basis of such data and the information collected from administrative reports, a few periodical progress reports have been brought out.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 84,
+        "span": "The existing arrangements in the Planning Commission for this purpose are inadequate"
+      },
+      {
+        "type": "Premise",
+        "start": 288,
+        "end": 470,
+        "span": "As the Director of the Progress Unit had also to function as the Director of the Plan Coordination Section, the work of Progress reporting failed to receive the attention it deserved"
+      },
+      {
+        "type": "Premise",
+        "start": 555,
+        "end": 673,
+        "span": "The data for the purpose of progress reports are obtained ad hoc from the Central Ministries and the State Governments"
+      },
+      {
+        "type": "Claim",
+        "start": 485,
+        "end": 553,
+        "span": "there are no arrangements at present for regular flow of information"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 3
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_75",
+    "paragraph": "The bodies created by the Government for consultation with the private sector, such as the Central Advisory Council on Industries and the various Development Councils, have not helped much in planning for the industrial sector. The Central Advisory Council is too large a body and can hardly be expected to make any significant contribution to the planning process. At best it can only provide a forum for a general discussion on plan policies and programs and might be used for this purpose. The Development Councils, however, can be made to serve as a useful instrument of industrial planning. Unfortunately, these have been used mostly as a platform where the private sector industries can air their grievances. For the purpose of development planning, these Councils have generally been ineffective.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 226,
+        "span": "The bodies created by the Government for consultation with the private sector, such as the Central Advisory Council on Industries and the various Development Councils, have not helped much in planning for the industrial sector"
+      },
+      {
+        "type": "Premise",
+        "start": 228,
+        "end": 364,
+        "span": "The Central Advisory Council is too large a body and can hardly be expected to make any significant contribution to the planning process"
+      },
+      {
+        "type": "Claim",
+        "start": 493,
+        "end": 594,
+        "span": "The Development Councils, however, can be made to serve as a useful instrument of industrial planning"
+      },
+      {
+        "type": "Claim",
+        "start": 715,
+        "end": 802,
+        "span": "For the purpose of development planning, these Councils have generally been ineffective"
+      },
+      {
+        "type": "Premise",
+        "start": 611,
+        "end": 713,
+        "span": "these have been used mostly as a platform where the private sector industries can air their grievances"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "attacks",
+        "head": 4,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_41",
+    "paragraph": "While psychological factors leading to over-estimation of expenditure may be cured through a reorientation of outlook, improvement in managerial technique should help in reducing, if not eliminating, large shortfalls from the expected levels of expenditure on projects. Such improvements will have a two-fold effect. The budget forecast will be more accurate; and the performance will be so controlled that it will approximate to the targets originally set. In the case of governmental schemes in general, a system of forward-looking or ‘perspective’ budget should be attempted for each service and activity—whether new or already existing—wherein requirements of manpower and materials for the next few years should be ascertained in advance. A budget so framed, when reviewed every year, will facilitate the precise formulation of the financial requirements of each year. During the course of construction of projects, systematic cash-flow statements should be prepared, and in this connection, modern control techniques like PERT should be made use of. After the construction stage, it will be necessary to install an operations budget covering production, sales, manpower, etc. in each project, so that the future needs could be adequately foreseen, and necessary administrative action taken in time.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 268,
+        "span": "While psychological factors leading to over-estimation of expenditure may be cured through a reorientation of outlook, improvement in managerial technique should help in reducing, if not eliminating, large shortfalls from the expected levels of expenditure on projects"
+      },
+      {
+        "type": "Premise",
+        "start": 317,
+        "end": 358,
+        "span": "The budget forecast will be more accurate"
+      },
+      {
+        "type": "Premise",
+        "start": 364,
+        "end": 456,
+        "span": "the performance will be so controlled that it will approximate to the targets originally set"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_93",
+    "paragraph": "The following criticisms have been made against the system of Centrally sponsored schemes:\n(a) Distortion of States' priorities caused by the existence of a pattern for Central assistance is accentuated in the case of Centrally sponsored schemes because reappropriation of funds from these schemes to others is not permitted as in the case of Centrally aided schemes.\n(b) While the criteria mentioned in paragraph 70, for determining whether a scheme should be Centrally sponsored are unexceptionable, in actual practice, a large part of the outlay on the Centrally sponsored schemes does not conform to these criteria. The States nevertheless are made to accept these schemes because the financial assistance offered by the Centre is not counted against the State Plan.\nThe details of the Centrally sponsored schemes are often not worked out by the Central Ministries until the Five Year Plan is far advanced. This leads to shortfalls.\nState Governments at the time of the preparation of their budgets are not aware of the Central assistance that will be forthcoming for the schemes because they are intimated earliest in June every year. This prevents the States from planning properly.\nAs the Centre takes the responsibility for scrutiny of the schemes, they are not subject to careful scrutiny by the State. The Centre, though responsible for the scrutiny, does not find time to do it in an adequate manner, with the result the schemes suffer from inadequate scrutiny.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 95,
+        "end": 245,
+        "span": "Distortion of States' priorities caused by the existence of a pattern for Central assistance is accentuated in the case of Centrally sponsored schemes"
+      },
+      {
+        "type": "Premise",
+        "start": 254,
+        "end": 366,
+        "span": "reappropriation of funds from these schemes to others is not permitted as in the case of Centrally aided schemes"
+      },
+      {
+        "type": "Claim",
+        "start": 1428,
+        "end": 1471,
+        "span": "the schemes suffer from inadequate scrutiny"
+      },
+      {
+        "type": "Premise",
+        "start": 937,
+        "end": 1138,
+        "span": "State Governments at the time of the preparation of their budgets are not aware of the Central assistance that will be forthcoming for the schemes because they are intimated earliest in June every year"
+      },
+      {
+        "type": "Claim",
+        "start": 1140,
+        "end": 1187,
+        "span": "This prevents the States from planning properly"
+      },
+      {
+        "type": "Premise",
+        "start": 1189,
+        "end": 1310,
+        "span": "As the Centre takes the responsibility for scrutiny of the schemes, they are not subject to careful scrutiny by the State"
+      },
+      {
+        "type": "Premise",
+        "start": 1312,
+        "end": 1410,
+        "span": "The Centre, though responsible for the scrutiny, does not find time to do it in an adequate manner"
+      },
+      {
+        "type": "Claim",
+        "start": 14,
+        "end": 89,
+        "span": "criticisms have been made against the system of Centrally sponsored schemes"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 7
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 4
+      },
+      {
+        "type": "supports",
+        "head": 5,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 6,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 4
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 7
+      }
+    ]
+  },
+  {
+    "id": "paragraph_8",
+    "paragraph": "To consider the lines on which the budgetary system should be reformed so that it may fulfill the extended role envisaged for it, it is necessary first to have a look at that system as it is now in operation.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 207,
+        "span": "To consider the lines on which the budgetary system should be reformed so that it may fulfill the extended role envisaged for it, it is necessary first to have a look at that system as it is now in operation"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_129",
+    "paragraph": "Recruitment of personnel for the Planning Commission is conditioned by certain needs peculiar to the planning process. National planning as a governmental function is of post-Independence origin. It was therefore quite natural that to begin with the planning positions were manned largely by persons with a predominantly administrative background. Planning involves a coordinated and forward-looking approach. This requires that the personnel engaged in planning work, especially those at higher levels, possess not only knowledge and practical experience in their respective areas of specialization but also the capacity to perceive the interrelationships among different sectors of the economy in the context of the larger Plan objectives. They have to be persons with imagination, creativity, and vision. This highly intellectual type of work calls for abilities different from those needed to run the day-to-day administration.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 117,
+        "span": "Recruitment of personnel for the Planning Commission is conditioned by certain needs peculiar to the planning process"
+      },
+      {
+        "type": "Premise",
+        "start": 410,
+        "end": 740,
+        "span": "This requires that the personnel engaged in planning work, especially those at higher levels, possess not only knowledge and practical experience in their respective areas of specialization but also the capacity to perceive the interrelationships among different sectors of the economy in the context of the larger Plan objectives"
+      },
+      {
+        "type": "Premise",
+        "start": 348,
+        "end": 408,
+        "span": "Planning involves a coordinated and forward-looking approach"
+      },
+      {
+        "type": "Premise",
+        "start": 742,
+        "end": 806,
+        "span": "They have to be persons with imagination, creativity, and vision"
+      },
+      {
+        "type": "Premise",
+        "start": 808,
+        "end": 930,
+        "span": "This highly intellectual type of work calls for abilities different from those needed to run the day-to-day administration"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 3
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 4
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 0
+      }
+    ]
+  }
+  
+]

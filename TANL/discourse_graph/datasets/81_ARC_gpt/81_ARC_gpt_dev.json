@@ -1,0 +1,587 @@
+[
+  {
+    "id": "paragraph_54",
+    "paragraph": "The economic classification of the budget is now presented as a supplementary document and has no specific role to play in the formulation of the budget. It is important that economic classification be integrated into the budgetary processes itself. For this purpose, the economic analysis of the estimates should be carried out by each department for each demand so that the total impact of the budget can be appraised at the central point where the consolidated budget is prepared.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 154,
+        "end": 248,
+        "span": "It is important that economic classification be integrated into the budgetary processes itself"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_99",
+    "paragraph": "It is important to ensure that the States fulfill their stipulated obligations in regard to mobilization of resources. It may happen that there is a shortfall in the implementation of the State Plan taken as a whole. As a result, the Central assistance utilized by the State may be more than what would be proportionate to the expenditure met by the State out of its own resources. The correct proportion being one initially set at the time of the finalization of the Plan. In such cases, there should be a corresponding reduction in the Central assistance. Necessary adjustments in this regard will have to be made after the close of the relevant financial year when the details of the State's Plan expenditure are available.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 119,
+        "end": 215,
+        "span": "It may happen that there is a shortfall in the implementation of the State Plan taken as a whole"
+      },
+      {
+        "type": "Premise",
+        "start": 230,
+        "end": 380,
+        "span": "the Central assistance utilized by the State may be more than what would be proportionate to the expenditure met by the State out of its own resources"
+      },
+      {
+        "type": "Claim",
+        "start": 489,
+        "end": 556,
+        "span": "there should be a corresponding reduction in the Central assistance"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 2
+      }
+    ]
+  },
+  {
+    "id": "paragraph_47",
+    "paragraph": "It has been noticed that despite the repeated instructions of the Finance Ministry, instances persist of departments and organizations not surrendering the surplus funds in time. This may be partly because executive authorities are not aware of the state of expenditure and the progressive total of expenditure against their allotment. The remedy in that case would be to improve and streamline their accounting and budgeting arrangement, a point which has been dealt with in some detail elsewhere in this report. We recognize, however, that there is also a psychological factor behind the reluctance to surrender funds in time and if the Ministries or project authorities could be given some assurance that underspending in one year would not prejudice the budget estimates for next year, the department’s reluctance to surrender funds would tend to diminish.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 25,
+        "end": 177,
+        "span": "despite the repeated instructions of the Finance Ministry, instances persist of departments and organizations not surrendering the surplus funds in time"
+      },
+      {
+        "type": "Premise",
+        "start": 179,
+        "end": 334,
+        "span": "This may be partly because executive authorities are not aware of the state of expenditure and the progressive total of expenditure against their allotment"
+      },
+      {
+        "type": "Premise",
+        "start": 542,
+        "end": 859,
+        "span": "there is also a psychological factor behind the reluctance to surrender funds in time and if the Ministries or project authorities could be given some assurance that underspending in one year would not prejudice the budget estimates for next year, the department’s reluctance to surrender funds would tend to diminish"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_82",
+    "paragraph": "We have outlined earlier in this chapter the present procedure for the finalization of the Annual Plans. The whole process is crammed into three days for each State and two days for each Union Territory, and is a race against time. Decisions are taken in a great hurry. The number of Working Groups is very large, and the Commission’s own representation on them is often at a lower level, for the reason that the Commission does not have enough senior officers to work on these Groups. There is an attempt to cover too wide a ground and in too much detail. A large number of State officials come to Delhi every year, and the time and the money spent on the whole exercise are hardly commensurate with the results achieved. We, therefore, consider that a thorough overhaul of the present procedures is necessary. With the constitution of Planning Boards in the States and Planning Cells in the Central Ministries, the detailed preparation of plan programmes, within the broad guidelines given by the Commission, would be the responsibility of the Boards and Planning Cells. The problem really is one of matching the annual plans to the resources available and of ensuring that each Annual Plan is a surer step towards the realization and fulfillment of the Five Year Plan as a whole. The Central Ministries and the Planning Commission will only have to ensure that optimum progress is made to achieve the Plan targets within available resources.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 752,
+        "end": 810,
+        "span": "a thorough overhaul of the present procedures is necessary"
+      },
+      {
+        "type": "Premise",
+        "start": 105,
+        "end": 230,
+        "span": "The whole process is crammed into three days for each State and two days for each Union Territory, and is a race against time"
+      },
+      {
+        "type": "Premise",
+        "start": 232,
+        "end": 268,
+        "span": "Decisions are taken in a great hurry"
+      },
+      {
+        "type": "Premise",
+        "start": 270,
+        "end": 387,
+        "span": "The number of Working Groups is very large, and the Commission’s own representation on them is often at a lower level"
+      },
+      {
+        "type": "Premise",
+        "start": 409,
+        "end": 484,
+        "span": "the Commission does not have enough senior officers to work on these Groups"
+      },
+      {
+        "type": "Premise",
+        "start": 557,
+        "end": 721,
+        "span": "A large number of State officials come to Delhi every year, and the time and the money spent on the whole exercise are hardly commensurate with the results achieved"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 5,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 3
+      }
+    ]
+  },
+  {
+    "id": "paragraph_94",
+    "paragraph": "There is some force in this criticism. The delays in settling the quantum of assistance for Centrally sponsored schemes can be removed by speeding up the decision without altering the structure and concept of assistance for such schemes. The system of providing Central assistance should be altered so that while the needs of national priorities and objectives are adequately taken care of, the States will be left with an incentive to husband their resources properly for investing them in programs suited to their own requirements, within, of course, the structure of the National Plan and subject to national priorities. There can be no getting away from the fact that planning, under our present conditions, requires Central direction, financing, and even determination, even though economic and social planning falls in the Concurrent List. Central supervision over the formulation of State Plans and their implementation cannot, therefore, be done away with. The Constitution itself embodies certain broad national objectives and also prescribes certain directive principles of State policies. The Central Government cannot, therefore, divest itself of the overall responsibility for seeing that the relevant Constitutional provisions are observed. Apart from all this, it is inevitable that the Centre should concern itself with those parts of the State Plan which flow from or which affect the execution of national policies or the overall development of the economy of the country, both in the agricultural and industrial fields. In order to encourage States to follow certain policies even in the State’s field and in the light of national objectives or policies, it has become necessary, and it will continue to be so, for the Central Government to take interest in the formulation and implementation of certain State schemes. Schemes of Central assistance to States have to cater to all these requirements, ensuring that they are framed in such a manner as not to unduly fetter the discretion of State Governments or to camp the initiative and cloud the judgment of the States in regard to matters in the State field.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 38,
+        "span": "There is some force in this criticism."
+      },
+      {
+        "type": "Claim",
+        "start": 39,
+        "end": 171,
+        "span": "The delays in settling the quantum of assistance for Centrally sponsored schemes can be removed by speeding up the decision without altering the structure and concept of assistance for such schemes."
+      },
+      {
+        "type": "Claim",
+        "start": 172,
+        "end": 334,
+        "span": "The system of providing Central assistance should be altered so that while the needs of national priorities and objectives are adequately taken care of, the States will be left with an incentive to husband their resources properly for investing them in programs suited to their own requirements, within, of course, the structure of the National Plan and subject to national priorities."
+      },
+      {
+        "type": "Claim",
+        "start": 335,
+        "end": 528,
+        "span": "There can be no getting away from the fact that planning, under our present conditions, requires Central direction, financing, and even determination, even though economic and social planning falls in the Concurrent List."
+      },
+      {
+        "type": "Claim",
+        "start": 529,
+        "end": 636,
+        "span": "Central supervision over the formulation of State Plans and their implementation cannot, therefore, be done away with."
+      },
+      {
+        "type": "Premise",
+        "start": 637,
+        "end": 756,
+        "span": "The Constitution itself embodies certain broad national objectives and also prescribes certain directive principles of State policies."
+      },
+      {
+        "type": "Claim",
+        "start": 757,
+        "end": 898,
+        "span": "The Central Government cannot, therefore, divest itself of the overall responsibility for seeing that the relevant Constitutional provisions are observed."
+      },
+      {
+        "type": "Claim",
+        "start": 899,
+        "end": 1142,
+        "span": "Apart from all this, it is inevitable that the Centre should concern itself with those parts of the State Plan which flow from or which affect the execution of national policies or the overall development of the economy of the country, both in the agricultural and industrial fields."
+      },
+      {
+        "type": "Claim",
+        "start": 1143,
+        "end": 1395,
+        "span": "In order to encourage States to follow certain policies even in the State’s field and in the light of national objectives or policies, it has become necessary, and it will continue to be so, for the Central Government to take interest in the formulation and implementation of certain State schemes."
+      },
+      {
+        "type": "Claim",
+        "start": 1396,
+        "end": 1646,
+        "span": "Schemes of Central assistance to States have to cater to all these requirements, ensuring that they are framed in such a manner as not to unduly fetter the discretion of State Governments or to camp the initiative and cloud the judgment of the States in regard to matters in the State field."
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 4
+      },
+      {
+        "type": "supports",
+        "head": 5,
+        "tail": 6
+      },
+      {
+        "type": "supports",
+        "head": 6,
+        "tail": 7
+      },
+      {
+        "type": "supports",
+        "head": 7,
+        "tail": 8
+      },
+      {
+        "type": "supports",
+        "head": 8,
+        "tail": 9
+      }
+    ]
+  },
+  {
+    "id": "paragraph_151",
+    "paragraph": "At the operational level, planning cannot be divorced from implementation. A District Plan would necessarily have to identify the particular potentialities of development, assess its crucial needs, and formulate specific measures to exploit local resources and meet local needs. The best arrangement would be for the same set of persons responsible for implementation to also be made responsible for planning. Therefore, we would like the work relating to planning at the District level to be handled by the developmental setup in the district.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 73,
+        "span": "At the operational level, planning cannot be divorced from implementation"
+      },
+      {
+        "type": "Premise",
+        "start": 75,
+        "end": 277,
+        "span": "A District Plan would necessarily have to identify the particular potentialities of development, assess its crucial needs, and formulate specific measures to exploit local resources and meet local needs"
+      },
+      {
+        "type": "Premise",
+        "start": 279,
+        "end": 408,
+        "span": "The best arrangement would be for the same set of persons responsible for implementation to also be made responsible for planning"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_71",
+    "paragraph": "In view of the specialized nature of their functions, the Planning Cells should be suitably staffed with technical and professional expertise. The Cell should be small in size and be headed by a senior technical officer or a Joint Secretary, as may be appropriate. It should function under the overall supervision of the Secretary.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 145,
+        "span": "In view of the specialized nature of their functions, the Planning Cells should be suitably staffed with technical and professional expertise."
+      },
+      {
+        "type": "Claim",
+        "start": 146,
+        "end": 268,
+        "span": "The Cell should be small in size and be headed by a senior technical officer or a Joint Secretary, as may be appropriate."
+      },
+      {
+        "type": "Claim",
+        "start": 269,
+        "end": 337,
+        "span": "It should function under the overall supervision of the Secretary."
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_95",
+    "paragraph": "On considering all these factors, it is necessary that the targets of the State Plans and the financial outlay required for achieving them should first be realistically fixed. The proposed financial outlay should be of a magnitude that can be covered by the State’s own resources supplemented by Central assistance. The amount of Central assistance will naturally be determined by the resources position of the Centre and its own programmes for plan expenditure. Out of the total Central assistance, the amount which should be given in the form of loans should first be fixed. This loan assistance will be earmarked for specific projects or parts of specific projects. Some schemes would be such that they would involve elements of revenue as well as capital expenditure. In such cases, the loan assistance should be earmarked for the capital element of these composite projects. The balance left out of the total assistance after providing for loans would be available for assistance in the shape of grants. Hitherto, the grants for individual schemes have been fixed in accordance with pre-determined patterns. We suggest that these patterns be abolished. For certain selected schemes or groups of schemes of basic national importance, the amount of grant assistance might be fixed at 100% and tied thereto. The balance of the grant assistance might then be allocated between other schemes pro rata. While this amount will be distributed between various schemes, the amount allocated need not be tied to those schemes. In other words, it should be possible for the States to reappropriate the amount between the various schemes for which assistance is not required to be “tied”.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 148,
+        "span": "On considering all these factors, it is necessary that the targets of the State Plans and the financial outlay required for achieving them should first be realistically fixed."
+      },
+      {
+        "type": "Claim",
+        "start": 150,
+        "end": 260,
+        "span": "The proposed financial outlay should be of a magnitude that can be covered by the State’s own resources supplemented by Central assistance."
+      },
+      {
+        "type": "Premise",
+        "start": 262,
+        "end": 370,
+        "span": "The amount of Central assistance will naturally be determined by the resources position of the Centre and its own programmes for plan expenditure."
+      },
+      {
+        "type": "Claim",
+        "start": 372,
+        "end": 460,
+        "span": "Out of the total Central assistance, the amount which should be given in the form of loans should first be fixed."
+      },
+      {
+        "type": "Premise",
+        "start": 462,
+        "end": 540,
+        "span": "This loan assistance will be earmarked for specific projects or parts of specific projects."
+      },
+      {
+        "type": "Premise",
+        "start": 542,
+        "end": 600,
+        "span": "Some schemes would be such that they would involve elements of revenue as well as capital expenditure."
+      },
+      {
+        "type": "Claim",
+        "start": 602,
+        "end": 680,
+        "span": "In such cases, the loan assistance should be earmarked for the capital element of these composite projects."
+      },
+      {
+        "type": "Premise",
+        "start": 682,
+        "end": 760,
+        "span": "The balance left out of the total assistance after providing for loans would be available for assistance in the shape of grants."
+      },
+      {
+        "type": "Claim",
+        "start": 762,
+        "end": 820,
+        "span": "Hitherto, the grants for individual schemes have been fixed in accordance with pre-determined patterns."
+      },
+      {
+        "type": "Claim",
+        "start": 822,
+        "end": 860,
+        "span": "We suggest that these patterns be abolished."
+      },
+      {
+        "type": "Claim",
+        "start": 862,
+        "end": 950,
+        "span": "For certain selected schemes or groups of schemes of basic national importance, the amount of grant assistance might be fixed at 100% and tied thereto."
+      },
+      {
+        "type": "Claim",
+        "start": 952,
+        "end": 1020,
+        "span": "The balance of the grant assistance might then be allocated between other schemes pro rata."
+      },
+      {
+        "type": "Claim",
+        "start": 1022,
+        "end": 1100,
+        "span": "While this amount will be distributed between various schemes, the amount allocated need not be tied to those schemes."
+      },
+      {
+        "type": "Claim",
+        "start": 1102,
+        "end": 1180,
+        "span": "In other words, it should be possible for the States to reappropriate the amount between the various schemes for which assistance is not required to be “tied”"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 3
+      },
+      {
+        "type": "supports",
+        "head": 5,
+        "tail": 6
+      },
+      {
+        "type": "attacks",
+        "head": 9,
+        "tail": 8
+      },
+      {
+        "type": "supports",
+        "head": 10,
+        "tail": 9
+      },
+      {
+        "type": "supports",
+        "head": 11,
+        "tail": 10
+      },
+      {
+        "type": "supports",
+        "head": 12,
+        "tail": 11
+      },
+      {
+        "type": "supports",
+        "head": 13,
+        "tail": 12
+      },
+      {
+        "type": "supports",
+        "head": 7,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 6,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 9,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_91",
+    "paragraph": "The following criticisms have been made about the adoption of a uniform pattern of assistance for Centrally aided schemes:\n(a) There is a large variety of patterns which cause unnecessary confusion and create a large amount of work at all levels.\n(b) The procedure for the pattern of the scheme is complex and delays in decision are caused thereby. The readjustment of grants and loans in the light of actual expenditure is a time-consuming process.\n(c) The main objective underlying the pattern of assistance, viz., that funds are used so as to achieve certain pre-determined ends, has remained largely unfulfilled in view of the possibility of circumventing these objectives as sub-paras (d) and (e) below suggest. Instead, what has been achieved is an artificial uniformity in the implementation of certain schemes in different States.\nIn general, it is permissible to reappropriate funds from one scheme to another falling under the same head of development provided that the latter scheme is also one which is eligible for Central assistance. However, there is no means of preventing, in time, the reappropriation within the same head of development from an ‘assisted scheme’ to an ‘unassisted scheme’.\nThe mechanism of the Miscellaneous Development Loan enables the States to utilize the assistance provided to them for certain purposes for quite different purposes. The disability suffered in consequence is only the conversion of a portion of the grant into a loan. This is not felt to be a big burden seeing that the original loans are serviced by further loans from the Centre.\n(f) In many cases, States are persuaded to take on projects which do not fit well with their needs and priorities. This they do because the assistance from the Centre will be forthcoming only in accordance with the pattern prescribed by it. However, the States are in a better position to assess the claims of different schemes in relation to their own needs and capacities. Such needs and capacities vary from State to State. So, if they are persuaded to implement certain schemes according to the wishes of the Centre which qualify for assistance in accordance with a rigid pattern, the result can well be a distortion of priorities from the State’s point of view.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 14,
+        "end": 121,
+        "span": "criticisms have been made about the adoption of a uniform pattern of assistance for Centrally aided schemes"
+      },
+      {
+        "type": "Premise",
+        "start": 127,
+        "end": 244,
+        "span": "There is a large variety of patterns which cause unnecessary confusion and create a large amount of work at all level"
+      },
+      {
+        "type": "Premise",
+        "start": 251,
+        "end": 347,
+        "span": "The procedure for the pattern of the scheme is complex and delays in decision are caused thereby"
+      },
+      {
+        "type": "Premise",
+        "start": 349,
+        "end": 448,
+        "span": "The readjustment of grants and loans in the light of actual expenditure is a time-consuming process"
+      },
+      {
+        "type": "Claim",
+        "start": 454,
+        "end": 676,
+        "span": "The main objective underlying the pattern of assistance, viz., that funds are used so as to achieve certain pre-determined ends, has remained largely unfulfilled in view of the possibility of circumventing these objectives"
+      },
+      {
+        "type": "Claim",
+        "start": 1607,
+        "end": 1701,
+        "span": "States are persuaded to take on projects which do not fit well with their needs and priorities"
+      },
+      {
+        "type": "Premise",
+        "start": 1724,
+        "end": 1827,
+        "span": "the assistance from the Centre will be forthcoming only in accordance with the pattern prescribed by it"
+      },
+      {
+        "type": "Claim",
+        "start": 2019,
+        "end": 2253,
+        "span": "if they are persuaded to implement certain schemes according to the wishes of the Centre which qualify for assistance in accordance with a rigid pattern, the result can well be a distortion of priorities from the State’s point of view"
+      },
+      {
+        "type": "Premise",
+        "start": 1838,
+        "end": 1961,
+        "span": "the States are in a better position to assess the claims of different schemes in relation to their own needs and capacities"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 6,
+        "tail": 5
+      },
+      {
+        "type": "supports",
+        "head": 5,
+        "tail": 7
+      },
+      {
+        "type": "supports",
+        "head": 8,
+        "tail": 7
+      }
+    ]
+  },
+  {
+    "id": "paragraph_40",
+    "paragraph": "Accuracy of Budget Estimates - Expenditure\n31. Over-estimation of expenditure aggravates the evil consequences of under-estimation of revenue. Like the latter, it is partially due to the estimator's psychological approach to his task. Just as the over-cautious estimator of revenue tries to provide for a possible inability to reach his target, the spending authority, apprehending that his estimates may be pruned down at a higher level or feeling that it is safe to provide for a possible contingency of expenditure outstripping estimates, pitches his demands too high.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 47,
+        "end": 141,
+        "span": "Over-estimation of expenditure aggravates the evil consequences of under-estimation of revenue"
+      }
+    ],
+    "relations": []
+  }
+]

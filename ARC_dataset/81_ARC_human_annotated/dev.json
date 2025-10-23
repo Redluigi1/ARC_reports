@@ -1,0 +1,167 @@
+[
+  {
+    "id": "paragraph_99",
+    "paragraph": "It is important to ensure that the States fulfill their stipulated obligations in regard to mobilization of resources. It may happen that there is a shortfall in the implementation of the State Plan taken as a whole. As a result, the Central assistance utilized by the State may be more than what would be proportionate to the expenditure met by the State out of its own resources. The correct proportion being one initially set at the time of the finalization of the Plan. In such cases, there should be a corresponding reduction in the Central assistance. Necessary adjustments in this regard will have to be made after the close of the relevant financial year when the details of the State's Plan expenditure are available.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 119,
+        "end": 215,
+        "span": "It may happen that there is a shortfall in the implementation of the State Plan taken as a whole"
+      },
+      {
+        "type": "Premise",
+        "start": 230,
+        "end": 380,
+        "span": "the Central assistance utilized by the State may be more than what would be proportionate to the expenditure met by the State out of its own resources"
+      },
+      {
+        "type": "Claim",
+        "start": 489,
+        "end": 556,
+        "span": "there should be a corresponding reduction in the Central assistance"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 2
+      }
+    ]
+  },
+  {
+    "id": "paragraph_91",
+    "paragraph": "The following criticisms have been made about the adoption of a uniform pattern of assistance for Centrally aided schemes:\n(a) There is a large variety of patterns which cause unnecessary confusion and create a large amount of work at all levels.\n(b) The procedure for the pattern of the scheme is complex and delays in decision are caused thereby. The readjustment of grants and loans in the light of actual expenditure is a time-consuming process.\n(c) The main objective underlying the pattern of assistance, viz., that funds are used so as to achieve certain pre-determined ends, has remained largely unfulfilled in view of the possibility of circumventing these objectives as sub-paras (d) and (e) below suggest. Instead, what has been achieved is an artificial uniformity in the implementation of certain schemes in different States.\nIn general, it is permissible to reappropriate funds from one scheme to another falling under the same head of development provided that the latter scheme is also one which is eligible for Central assistance. However, there is no means of preventing, in time, the reappropriation within the same head of development from an ‘assisted scheme’ to an ‘unassisted scheme’.\nThe mechanism of the Miscellaneous Development Loan enables the States to utilize the assistance provided to them for certain purposes for quite different purposes. The disability suffered in consequence is only the conversion of a portion of the grant into a loan. This is not felt to be a big burden seeing that the original loans are serviced by further loans from the Centre.\n(f) In many cases, States are persuaded to take on projects which do not fit well with their needs and priorities. This they do because the assistance from the Centre will be forthcoming only in accordance with the pattern prescribed by it. However, the States are in a better position to assess the claims of different schemes in relation to their own needs and capacities. Such needs and capacities vary from State to State. So, if they are persuaded to implement certain schemes according to the wishes of the Centre which qualify for assistance in accordance with a rigid pattern, the result can well be a distortion of priorities from the State’s point of view.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 127,
+        "end": 245,
+        "span": "There is a large variety of patterns which cause unnecessary confusion and create a large amount of work at all levels"
+      },
+      {
+        "type": "Premise",
+        "start": 251,
+        "end": 347,
+        "span": "The procedure for the pattern of the scheme is complex and delays in decision are caused thereby"
+      },
+      {
+        "type": "Premise",
+        "start": 349,
+        "end": 448,
+        "span": "The readjustment of grants and loans in the light of actual expenditure is a time-consuming process"
+      },
+      {
+        "type": "Premise",
+        "start": 1724,
+        "end": 1827,
+        "span": "the assistance from the Centre will be forthcoming only in accordance with the pattern prescribed by it"
+      },
+      {
+        "type": "Premise",
+        "start": 1838,
+        "end": 1961,
+        "span": "the States are in a better position to assess the claims of different schemes in relation to their own needs and capacities"
+      },
+      {
+        "type": "Claim",
+        "start": 2019,
+        "end": 2253,
+        "span": "if they are persuaded to implement certain schemes according to the wishes of the Centre which qualify for assistance in accordance with a rigid pattern, the result can well be a distortion of priorities from the State’s point of view"
+      },
+      {
+        "type": "Claim",
+        "start": 14,
+        "end": 121,
+        "span": "criticisms have been made about the adoption of a uniform pattern of assistance for Centrally aided schemes"
+      },
+      {
+        "type": "Claim",
+        "start": 1607,
+        "end": 1701,
+        "span": "States are persuaded to take on projects which do not fit well with their needs and priorities"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 6
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 6
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 7
+      },
+      {
+        "type": "supports",
+        "head": 5,
+        "tail": 7
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 5
+      },
+      {
+        "type": "supports",
+        "head": 7,
+        "tail": 6
+      }
+    ]
+  },
+  
+
+  {
+    "id": "paragraph_47",
+    "paragraph": "It has been noticed that despite the repeated instructions of the Finance Ministry, instances persist of departments and organizations not surrendering the surplus funds in time. This may be partly because executive authorities are not aware of the state of expenditure and the progressive total of expenditure against their allotment. The remedy in that case would be to improve and streamline their accounting and budgeting arrangement, a point which has been dealt with in some detail elsewhere in this report. We recognize, however, that there is also a psychological factor behind the reluctance to surrender funds in time and if the Ministries or project authorities could be given some assurance that underspending in one year would not prejudice the budget estimates for next year, the department’s reluctance to surrender funds would tend to diminish.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 25,
+        "end": 177,
+        "span": "despite the repeated instructions of the Finance Ministry, instances persist of departments and organizations not surrendering the surplus funds in time"
+      },
+      {
+        "type": "Premise",
+        "start": 179,
+        "end": 334,
+        "span": "This may be partly because executive authorities are not aware of the state of expenditure and the progressive total of expenditure against their allotment"
+      },
+      {
+        "type": "Premise",
+        "start": 542,
+        "end": 859,
+        "span": "there is also a psychological factor behind the reluctance to surrender funds in time and if the Ministries or project authorities could be given some assurance that underspending in one year would not prejudice the budget estimates for next year, the department’s reluctance to surrender funds would tend to diminish"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      }
+    ]
+  }
+]

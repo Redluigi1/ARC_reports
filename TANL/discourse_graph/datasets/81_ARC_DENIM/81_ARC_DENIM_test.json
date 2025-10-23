@@ -1,0 +1,424 @@
+[
+  {
+    "id": "paragraph_100",
+    "paragraph": "A suggestion has been made that the category of \"Centrally sponsored\" schemes should be completely abolished. We do not agree. No doubt the number of the Centrally sponsored schemes should be reduced to the maximum extent possible. Even after the largest possible number of such schemes is taken away from the 'sponsored' category, there will still remain programmes which will have to be carried out by the State authorities but which cannot be financed from the State Plan allocations. Some important examples of such programmes are basic research, exploratory work, schemes linked to Central projects, programmes connected with exports or defence and programmes extending over two or more States. However, the principles mentioned in para 70 as providing the criteria for determining which projects should be Centrally sponsored need to be strictly applied.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 232,
+        "end": 486,
+        "span": "Even after the largest possible number of such schemes is taken away from the 'sponsored' category, there will still remain programmes which will have to be carried out by the State authorities but which cannot be financed from the State Plan allocations"
+      },
+      {
+        "type": "Premise",
+        "start": 488,
+        "end": 698,
+        "span": "Some important examples of such programmes are basic research, exploratory work, schemes linked to Central projects, programmes connected with exports or defence and programmes extending over two or more States"
+      },
+      {
+        "type": "Claim",
+        "start": 32,
+        "end": 108,
+        "span": "the category of \"Centrally sponsored\" schemes should be completely abolished"
+      }
+    ],
+    "relations": [
+      {
+        "type": "attacks",
+        "head": 0,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_147",
+    "paragraph": "It would be necessary to have Planning Cells in the development departments of the State Governments, more or less on the same lines as envisaged for the Central Ministries. Their functions would also be similar to those of the Planning Cells in the Central Ministries.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 172,
+        "span": "It would be necessary to have Planning Cells in the development departments of the State Governments, more or less on the same lines as envisaged for the Central Ministries"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_156",
+    "paragraph": "The present information system needs to be substantially improved to ensure a constant and uninterrupted flow of information to the Commission from the States, the Central Ministries, and other major implementing agencies. Timely fulfillment by the private sector of the tasks envisaged for it in the Plan is equally important. Methods will, therefore, have to be devised to obtain the data relating to progress from at least the large organized industries in the private sector.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 221,
+        "span": "The present information system needs to be substantially improved to ensure a constant and uninterrupted flow of information to the Commission from the States, the Central Ministries, and other major implementing agencies"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_131",
+    "paragraph": "It is very important that senior positions in the Commission are not held by the same officers for a long time. They would lose practical touch if they stay too long in the Commission. All top appointments in the Planning Commission should, therefore, be made on a contract basis in the case of personnel drawn from the non-official sector and on a fixed tenure basis for persons taken on loan from the Government services. After their stipulated period in the Commission is over, they should go back to their parent organizations. In the case of government officials, the experience gained in the Commission would be of value to them in the discharge of their normal functions, particularly in regard to planning of schemes and projects. Such officials as have done well should be brought back after a further spell in their parent offices. Even as regards the middle and lower level technical staff, there should be a personnel exchange programme between the Commission and sectoral agencies at the Central and State levels. This would promote among the staff working in the Commission and other sectoral organizations a proper appreciation of their mutual roles, and contribute to cross fertilization of ideas.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 110,
+        "span": "It is very important that senior positions in the Commission are not held by the same officers for a long time"
+      },
+      {
+        "type": "Premise",
+        "start": 112,
+        "end": 183,
+        "span": "They would lose practical touch if they stay too long in the Commission"
+      },
+      {
+        "type": "Claim",
+        "start": 185,
+        "end": 422,
+        "span": "All top appointments in the Planning Commission should, therefore, be made on a contract basis in the case of personnel drawn from the non-official sector and on a fixed tenure basis for persons taken on loan from the Government services"
+      },
+      {
+        "type": "Claim",
+        "start": 1027,
+        "end": 1212,
+        "span": "This would promote among the staff working in the Commission and other sectoral organizations a proper appreciation of their mutual roles, and contribute to cross fertilization of ideas"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 3
+      }
+    ]
+  },
+  {
+    "id": "paragraph_87",
+    "paragraph": "Centrally Aided Schemes\n\nThe main objective of the Central assistance to States is to ensure that States implement effectively those schemes which are significant in the overall context of the national economy. The assistance is given in the form of grants as well as loans. The schemes qualifying for assistance are of two types—“the Centrally sponsored schemes” and “the Centrally aided schemes”. The former are dealt with in the next section. As for the latter, the procedure followed is briefly outlined below.",
+    "components": [],
+    "relations": []
+  },
+  {
+    "id": "paragraph_76",
+    "paragraph": "The lack of proper leadership and adequate technical support appear to be the main reasons for the failure of Development Councils to assist in the planning of industrial programs. With the constitution of Planning Cells in Ministries, as recommended, it should be possible to provide such leadership and to bring about more active and mutually beneficial cooperation between the private sector and the Ministry concerned. At the time of the formulation of a Five Year Plan, it would be useful to ask the Development Councils to prepare their own plans in the light of the general guidelines given by the Planning Commission and send them to the concerned Ministry. Both public and private sector undertakings are operating in certain common fields of industrial development. It would, therefore, be desirable to involve, on an ad hoc basis, representatives of the appropriate public undertakings in the formulation of the five year industrial plans by the Development Councils. Similarly, at the time of the preparation of the Annual Plan, a few representatives of the Development Councils concerned with major industries in the private sector should be associated with the relevant discussions and deliberations.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 179,
+        "span": "The lack of proper leadership and adequate technical support appear to be the main reasons for the failure of Development Councils to assist in the planning of industrial programs"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_115",
+    "paragraph": "The work relating to construction economies originated from the studies undertaken by the Study Teams of the Committee on Plan Projects. We are fully aware of the pressing need for effecting substantial economies in the construction costs of plan projects. However, in line with our general approach of divesting the Commission of all its extraneous work, we would like the Commission to discontinue doing this work. This work also can more appropriately be done by administrative agencies.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 417,
+        "end": 489,
+        "span": "This work also can more appropriately be done by administrative agencies"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_3",
+    "paragraph": "While financial administration is a crucial area of public administration, accounting provides the framework for the entire range of functions associated with it and audit the machinery for the appraisal of its working. The pattern and efficiency of the accounting system are of vital importance for the formulation, authorisation and execution of the budget and for the evaluation of performance. The organisation and procedures of audit by an external agency are designed with the primary objective of enforcing the accountability of the Executive to the Legislature, ensuring the observance of canons of financial propriety and incurring of expenditure for the purposes and within the limits authorised by the Legislature. The problem of reconciling the needs of audit with those of administration in devising a suitable structure of accounts has presented considerable difficulty in all attempts at reform and reorganisation of the system. A system geared exclusively to the needs of audit may fail to provide the necessary data and analysis to the administration for discharging its managerial role and may exercise a retarding influence on the tempo of administrative activity. On the other hand, a system devised primarily for facilitating managerial performance may fall short of the essential requirements of audit, and result in serious lapses and irregularities. Thus, what is required is a proper balance between the requirements of rigorous accuracy on the one hand and considerations of speed and efficiency in performance on the other.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 726,
+        "end": 942,
+        "span": "The problem of reconciling the needs of audit with those of administration in devising a suitable structure of accounts has presented considerable difficulty in all attempts at reform and reorganisation of the system"
+      },
+      {
+        "type": "Premise",
+        "start": 944,
+        "end": 1182,
+        "span": "A system geared exclusively to the needs of audit may fail to provide the necessary data and analysis to the administration for discharging its managerial role and may exercise a retarding influence on the tempo of administrative activity"
+      },
+      {
+        "type": "Premise",
+        "start": 1203,
+        "end": 1372,
+        "span": "a system devised primarily for facilitating managerial performance may fall short of the essential requirements of audit, and result in serious lapses and irregularities"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_162",
+    "paragraph": "Though the studies conducted by the PEO and the COPP have been useful, there are many important programs which have not yet been touched by either of them. Though the PEO is concerned with the assessment of programs in the rural sector, its evaluation is confined to a few Plan schemes at a time. In the case of COPP, the evaluation has been done on an ad hoc basis. It is true that evaluation by the Planning Commission cannot and should not cover all schemes and programs in the Plan; but it is necessary that the crucial programs are studied continuously and in depth.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 154,
+        "span": "Though the studies conducted by the PEO and the COPP have been useful, there are many important programs which have not yet been touched by either of them"
+      },
+      {
+        "type": "Premise",
+        "start": 156,
+        "end": 295,
+        "span": "Though the PEO is concerned with the assessment of programs in the rural sector, its evaluation is confined to a few Plan schemes at a time"
+      },
+      {
+        "type": "Premise",
+        "start": 297,
+        "end": 365,
+        "span": "In the case of COPP, the evaluation has been done on an ad hoc basis"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_80",
+    "paragraph": "The Study Team on Financial Administration, while suggesting a general liberalization of financial delegations, has drawn attention to one particular item in respect of which it recognizes \"the need for greater overall control,\" namely, the creation of posts with the resultant increase in establishment costs. It suggests that the proposals for additional staff or creation of posts should be considered by a well-trained Staff Inspection Unit composed of officers with adequate training in methods of work study, work measurement, etc. We agree with the Study Team. There is considerable justification in the general complaint that the increase in staff has been out of proportion to the needs of work.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 328,
+        "end": 536,
+        "span": "the proposals for additional staff or creation of posts should be considered by a well-trained Staff Inspection Unit composed of officers with adequate training in methods of work study, work measurement, etc"
+      },
+      {
+        "type": "Premise",
+        "start": 568,
+        "end": 703,
+        "span": "There is considerable justification in the general complaint that the increase in staff has been out of proportion to the needs of work"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_116",
+    "paragraph": "We also feel that support to general socio-economic research should more appropriately be the function of the Ministry of Education, the University Grants Commission, or such other agency as the Government may like to constitute for this specific purpose. We understand that the Committee on Social Sciences Research, set up by the Planning Commission, has in its interim report recommended the setting up of a Council of Social Science Research. All the field research needed by the Commission having a direct bearing on its work should be farmed out to research institutions which have competence to undertake such studies. The Commission would thus need only a nucleus staff in the present Socio-Economic Research Division to attend to this part of the work.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 18,
+        "end": 254,
+        "span": "support to general socio-economic research should more appropriately be the function of the Ministry of Education, the University Grants Commission, or such other agency as the Government may like to constitute for this specific purpose"
+      },
+      {
+        "type": "Premise",
+        "start": 447,
+        "end": 624,
+        "span": "All the field research needed by the Commission having a direct bearing on its work should be farmed out to research institutions which have competence to undertake such studies"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_154",
+    "paragraph": "Progress reporting arrangements must be incorporated into the administrative structure established for the execution of specific projects or programs. It is essential that data about the progress of the more significant schemes reaches the concerned planning agency promptly so that it can recommend immediate corrective measures and any necessary changes in programs. The Planning Commission must be kept fully informed about the progress of critical plan projects. The achievement of the overall plan targets depends on the execution of these projects according to schedule.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 149,
+        "span": "Progress reporting arrangements must be incorporated into the administrative structure established for the execution of specific projects or programs"
+      },
+      {
+        "type": "Premise",
+        "start": 151,
+        "end": 367,
+        "span": "It is essential that data about the progress of the more significant schemes reaches the concerned planning agency promptly so that it can recommend immediate corrective measures and any necessary changes in programs"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_62",
+    "paragraph": "Chapter III\nFinancial Control and Management\n48. The control of the Finance Ministry over public expenditure is exercised in the main at three stages: (i) approval of programmes or policies in principle, (ii) acceptance of provisions in the budget estimates, and (iii) prior sanction to incurring of expenditure subject to such powers as have been delegated to the administrative Ministries. It is the control at the first and third stages that generally engages much of the time of the Finance Ministry and that impinges on the day-to-day working of the administrative Ministries. A control at these stages, if too rigid or detailed involving much time and effort, can slow down the pace of work, delay the implementation of projects—particularly developmental, commercial or industrial ones—and thereby cause loss of national effort or income. While the need for control or scrutiny is not denied, it must be constructive, purposeful, imaginative, and not narrow in outlook or cramping in effect. Various attempts have been made to achieve these objectives, but they have not yet been realized in adequate measure.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 392,
+        "end": 580,
+        "span": "It is the control at the first and third stages that generally engages much of the time of the Finance Ministry and that impinges on the day-to-day working of the administrative Ministries"
+      },
+      {
+        "type": "Premise",
+        "start": 582,
+        "end": 844,
+        "span": "A control at these stages, if too rigid or detailed involving much time and effort, can slow down the pace of work, delay the implementation of projects—particularly developmental, commercial or industrial ones—and thereby cause loss of national effort or income"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_88",
+    "paragraph": "Each year, the Annual Plans of States are formulated within the framework of the Five Year Plan by the Planning Commission after discussion with the representatives of the State Governments, Ministry of Finance, and the administrative Ministries concerned. The size of the Plan of each State is decided in the light of the resources to be raised by the State concerned and the total Central assistance which is found to be available on the basis of assessed resources of the Centre. The total plan outlay of a State is apportioned among the various programmes included in the Annual Plan. The amount provided by the Centre is allocated to the programmes which the Centre has decided to finance, in accordance with a prescribed pattern of assistance. This pattern provides for a 100% grant in certain cases and a 100% loan in certain other cases. In some other cases, varying percentages of loans and grants are given by the Centre, the State making up the balance if such loans and grants do not add up to the whole of the outlay in the case of any particular scheme. Some schemes are to be financed entirely by the States. The pattern of assistance is an indication of the relative priority which the Centre attaches to the schemes it agrees to finance. If the assistance admissible in accordance with the prescribed pattern is found to be less than the total assistance proposed to be allocated to any State, the shortfall is made good in the form of a Miscellaneous Development Loan. This loan is to be utilised for financing approved schemes only. If the total assistance falls short of the assistance calculated in accordance with the prescribed patterns, the plan programmes are revised so as to conform to the total Central assistance.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 257,
+        "end": 481,
+        "span": "The size of the Plan of each State is decided in the light of the resources to be raised by the State concerned and the total Central assistance which is found to be available on the basis of assessed resources of the Centre"
+      },
+      {
+        "type": "Premise",
+        "start": 589,
+        "end": 748,
+        "span": "The amount provided by the Centre is allocated to the programmes which the Centre has decided to finance, in accordance with a prescribed pattern of assistance"
+      },
+      {
+        "type": "Claim",
+        "start": 1124,
+        "end": 1253,
+        "span": "The pattern of assistance is an indication of the relative priority which the Centre attaches to the schemes it agrees to finance"
+      },
+      {
+        "type": "Premise",
+        "start": 846,
+        "end": 1066,
+        "span": "In some other cases, varying percentages of loans and grants are given by the Centre, the State making up the balance if such loans and grants do not add up to the whole of the outlay in the case of any particular scheme"
+      },
+      {
+        "type": "Premise",
+        "start": 750,
+        "end": 844,
+        "span": "This pattern provides for a 100% grant in certain cases and a 100% loan in certain other cases"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 1
+      }
+    ]
+  },
+  {
+    "id": "paragraph_107",
+    "paragraph": "The type and number of personnel that the Commission would require would depend on the functions which the Commission has to perform. As we said in our Interim Report, the basic functions of the Planning Commission are Plan Formulation and Evaluation. We deal with Evaluation in Chapter VI. As regards the Plan Formulation; we have already mentioned the reasons why the Planning Commission should confine itself to the broad aspects of planning. We agree with the Study Team on the Machinery for Planning that it should be responsible only “for formulating the objectives, laying down priorities, indicating broad sectoral outlays, fixing the basic targets and approving the main programmes together with criteria for selection of projects and schemes”. It is expected that the Planning Commission will concern itself only with the overall programmes and major projects. We have discussed earlier the type of projects which alone should attract the Planning Commission’s scrutiny. In such a scheme of allocation of planning functions, the various Central Ministries, State Governments and other executive agencies will be responsible for “detailed sectoral planning including elaboration of targets and formulation of individual projects and schemes, their detailed examination, scrutiny and implementation”.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 366,
+        "end": 444,
+        "span": "the Planning Commission should confine itself to the broad aspects of planning"
+      },
+      {
+        "type": "Premise",
+        "start": 446,
+        "end": 752,
+        "span": "We agree with the Study Team on the Machinery for Planning that it should be responsible only “for formulating the objectives, laying down priorities, indicating broad sectoral outlays, fixing the basic targets and approving the main programmes together with criteria for selection of projects and schemes”"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_98",
+    "paragraph": "An important feature of the modified procedure proposed above is the singling out of certain schemes or groups of schemes as being of basic national importance. We do not intend to list out such schemes but would like to point out that utmost care should be devoted in their selection and that their number should be kept to a minimum. The assistance provided for such schemes is to be 'tied' to them: Shortfalls in performance on these schemes should automatically result in a corresponding downward adjustment of the amount of assistance. The tie should be to a scheme or a group of schemes and not, preferably, to a head of development. It is not necessary that schemes or group of schemes selected for tied assistance should be the same in all the States.",
+    "components": [],
+    "relations": []
+  },
+  {
+    "id": "paragraph_142",
+    "paragraph": "We would, therefore, like the institution of the Programme Advisers to continue. They should be persons with wide knowledge and experience and should possess the qualities of a mediator and a negotiator. Their selection should not be confined to the officers of any particular service. It should be ensured that they stay in their positions for a period of at least five years. In case the services of a Programme Adviser are likely to be lost as a result of his being due for promotion elsewhere, he should be given the benefits of promotion even while continuing to work as a Programme Adviser.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 498,
+        "end": 595,
+        "span": "he should be given the benefits of promotion even while continuing to work as a Programme Adviser"
+      },
+      {
+        "type": "Premise",
+        "start": 378,
+        "end": 496,
+        "span": "In case the services of a Programme Adviser are likely to be lost as a result of his being due for promotion elsewhere"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      }
+    ]
+  }
+]

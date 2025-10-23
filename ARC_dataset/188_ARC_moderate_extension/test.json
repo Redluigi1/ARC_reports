@@ -1,0 +1,71 @@
+[
+  {
+    "id": "paragraph_147",
+    "paragraph": "It would be necessary to have Planning Cells in the development departments of the State Governments, more or less on the same lines as envisaged for the Central Ministries. Their functions would also be similar to those of the Planning Cells in the Central Ministries.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 172,
+        "span": "It would be necessary to have Planning Cells in the development departments of the State Governments, more or less on the same lines as envisaged for the Central Ministries"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_156",
+    "paragraph": "The present information system needs to be substantially improved to ensure a constant and uninterrupted flow of information to the Commission from the States, the Central Ministries, and other major implementing agencies. Timely fulfillment by the private sector of the tasks envisaged for it in the Plan is equally important. Methods will, therefore, have to be devised to obtain the data relating to progress from at least the large organized industries in the private sector.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 221,
+        "span": "The present information system needs to be substantially improved to ensure a constant and uninterrupted flow of information to the Commission from the States, the Central Ministries, and other major implementing agencies"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_131",
+    "paragraph": "It is very important that senior positions in the Commission are not held by the same officers for a long time. They would lose practical touch if they stay too long in the Commission. All top appointments in the Planning Commission should, therefore, be made on a contract basis in the case of personnel drawn from the non-official sector and on a fixed tenure basis for persons taken on loan from the Government services. After their stipulated period in the Commission is over, they should go back to their parent organizations. In the case of government officials, the experience gained in the Commission would be of value to them in the discharge of their normal functions, particularly in regard to planning of schemes and projects. Such officials as have done well should be brought back after a further spell in their parent offices. Even as regards the middle and lower level technical staff, there should be a personnel exchange programme between the Commission and sectoral agencies at the Central and State levels. This would promote among the staff working in the Commission and other sectoral organizations a proper appreciation of their mutual roles, and contribute to cross fertilization of ideas.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 110,
+        "span": "It is very important that senior positions in the Commission are not held by the same officers for a long time"
+      },
+      {
+        "type": "Premise",
+        "start": 112,
+        "end": 183,
+        "span": "They would lose practical touch if they stay too long in the Commission"
+      },
+      {
+        "type": "Claim",
+        "start": 185,
+        "end": 422,
+        "span": "All top appointments in the Planning Commission should, therefore, be made on a contract basis in the case of personnel drawn from the non-official sector and on a fixed tenure basis for persons taken on loan from the Government services"
+      },
+      {
+        "type": "Claim",
+        "start": 1027,
+        "end": 1212,
+        "span": "This would promote among the staff working in the Commission and other sectoral organizations a proper appreciation of their mutual roles, and contribute to cross fertilization of ideas"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 3
+      }
+    ]
+  }
+  
+]

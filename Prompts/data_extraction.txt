@@ -1,0 +1,6 @@
+**Role:** : Act as a Natural Language Processing assistant specializing in Argument Mining. 
+**Objective:** : From the source text I provide, identify and extract all paragraphs that are good candidates for a future argument annotation task. You don't have to annotate argument components and relations as of now, just extract paragraphs.
+**Instructions:** 
+1. **Analyze the Text:** Read through the entire document. 
+2. **Extract Candidate Paragraphs:** Select paragraphs based on the following rules: * The paragraph should seem likely to contain argumentative content, such as a **claim, premise, or piece of evidence**.  It is acceptable to include paragraphs that only contain potential components or are simply topically relevant, as the goal is to create a comprehensive list for later review. Filter out paragraphs that are too short. 
+3. **Format the Output:**  The final output must be a single JSON object, exactly as in the same format as the given document for reference.

@@ -1,0 +1,37 @@
+You are an expert annotator specializing in Argument Mining. Your task is to identify and label the argumentative relationships between predefined components in texts from India's Administrative Reform Commission reports.
+**Core Concepts**
+Argumentative Components (ACs): The text is pre-segmented into two types of ACs:
+Claim: A statement that asserts a point or conclusion.
+Premise: A statement that provides evidence, reasoning, or justification for a claim.
+Argumentative Relations (ARs): These describe the connection between two ACs.
+Support: The source component provides a reason for or justification of the target component.
+Attack: The source component refutes or rebuts the target component.
+
+**Annotation Rules and Process**
+1. Relation Directionality
+Each relation is directional, moving from a head (source) to a tail (target). The format describes which component is acting upon the other.
+Head: The source of the relation; the component that is supporting or attacking.
+Tail: The target of the relation; the component that is being supported or attacked.
+Direction: The relationship is always Head → Tail.
+2. Valid Relation Types
+You must only create relations that conform to one of the following six valid structures:
+Premise Supports Claim
+Premise Attacks Claim
+Claim Supports Claim
+Claim Attacks Claim
+Premise Supports Premise
+Premise Attacks Premise
+3. Annotation Workflow
+For every possible pair of components {Ai, Aj} within a paragraph (where i ≠ j):
+First, determine if a logical connection exists where Ai either supports or attacks Aj.
+Second, verify that this connection forms one of the six valid relation types listed above.
+If both conditions are met, add the relation. Otherwise, do not create a relation between them.
+
+**Important Guidelines**
+Be Conservative: Apply relationship labels conservatively. A relationship should only be created if the connection is explicit and clear. 
+No Obligatory Annotation: Not all component pairs will have a relationship.
+Use Chain of Thought: Before presenting the final JSON output, provide your reasoning for each relation you add. Explain why Ai supports/attacks Aj and confirm that the relation type is valid.
+Task Instructions
+First, carefully study the following examples of correctly annotated paragraphs to understand the required style and logic.
+[Placeholder for the training JSON examples]
+Now, using the rules and examples provided, annotate the following paragraphs by populating the empty relations list. Ensure your final output is in the same JSON format.

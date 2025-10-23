@@ -1,0 +1,1489 @@
+[
+
+{
+        "id": "paragraph_32",
+        "paragraph": "We recognize that any change in the financial year would cause considerable dislocation in the administrative and statistical fields of activity. However, this consideration should not deter us from adopting a more rational, practical, and convenient system, keeping in view the many advantages which will accrue therefrom. We are confident that a change in the Financial Year is less likely to cause dislocation in national life than some of the changes introduced in recent years, for example, the decimal system of coinage, the metric system of weights and measures. Past experience in such matters shows that the process of adaptation to new systems superseding age-old practices will not be unduly protracted or painful.",
+        "components": [
+            {
+                "type": "Claim",
+                "start": 346,
+                "end": 568,
+                "span": "a change in the Financial Year is less likely to cause dislocation in national life than some of the changes introduced in recent years, for example, the decimal system of coinage, the metric system of weights and measures"
+            }
+        ],
+        "relations": []
+    },
+
+  {
+    "id": "paragraph_95",
+    "paragraph": "On considering all these factors, it is necessary that the targets of the State Plans and the financial outlay required for achieving them should first be realistically fixed. The proposed financial outlay should be of a magnitude that can be covered by the State’s own resources supplemented by Central assistance. The amount of Central assistance will naturally be determined by the resources position of the Centre and its own programmes for plan expenditure. Out of the total Central assistance, the amount which should be given in the form of loans should first be fixed. This loan assistance will be earmarked for specific projects or parts of specific projects. Some schemes would be such that they would involve elements of revenue as well as capital expenditure. In such cases, the loan assistance should be earmarked for the capital element of these composite projects. The balance left out of the total assistance after providing for loans would be available for assistance in the shape of grants. Hitherto, the grants for individual schemes have been fixed in accordance with pre-determined patterns. We suggest that these patterns be abolished. For certain selected schemes or groups of schemes of basic national importance, the amount of grant assistance might be fixed at 100% and tied thereto. The balance of the grant assistance might then be allocated between other schemes pro rata. While this amount will be distributed between various schemes, the amount allocated need not be tied to those schemes. In other words, it should be possible for the States to reappropriate the amount between the various schemes for which assistance is not required to be “tied”.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 34,
+        "end": 174,
+        "span": "it is necessary that the targets of the State Plans and the financial outlay required for achieving them should first be realistically fixed"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_54",
+    "paragraph": "The economic classification of the budget is now presented as a supplementary document and has no specific role to play in the formulation of the budget. It is important that economic classification be integrated into the budgetary processes itself. For this purpose, the economic analysis of the estimates should be carried out by each department for each demand so that the total impact of the budget can be appraised at the central point where the consolidated budget is prepared.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 154,
+        "end": 248,
+        "span": "It is important that economic classification be integrated into the budgetary processes itself"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_99",
+    "paragraph": "It is important to ensure that the States fulfill their stipulated obligations in regard to mobilization of resources. It may happen that there is a shortfall in the implementation of the State Plan taken as a whole. As a result, the Central assistance utilized by the State may be more than what would be proportionate to the expenditure met by the State out of its own resources. The correct proportion being one initially set at the time of the finalization of the Plan. In such cases, there should be a corresponding reduction in the Central assistance. Necessary adjustments in this regard will have to be made after the close of the relevant financial year when the details of the State's Plan expenditure are available.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 119,
+        "end": 215,
+        "span": "It may happen that there is a shortfall in the implementation of the State Plan taken as a whole"
+      },
+      {
+        "type": "Premise",
+        "start": 230,
+        "end": 380,
+        "span": "the Central assistance utilized by the State may be more than what would be proportionate to the expenditure met by the State out of its own resources"
+      },
+      {
+        "type": "Claim",
+        "start": 489,
+        "end": 556,
+        "span": "there should be a corresponding reduction in the Central assistance"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 2
+      }
+    ]
+  },
+  {
+    "id": "paragraph_91",
+    "paragraph": "The following criticisms have been made about the adoption of a uniform pattern of assistance for Centrally aided schemes:\n(a) There is a large variety of patterns which cause unnecessary confusion and create a large amount of work at all levels.\n(b) The procedure for the pattern of the scheme is complex and delays in decision are caused thereby. The readjustment of grants and loans in the light of actual expenditure is a time-consuming process.\n(c) The main objective underlying the pattern of assistance, viz., that funds are used so as to achieve certain pre-determined ends, has remained largely unfulfilled in view of the possibility of circumventing these objectives as sub-paras (d) and (e) below suggest. Instead, what has been achieved is an artificial uniformity in the implementation of certain schemes in different States.\nIn general, it is permissible to reappropriate funds from one scheme to another falling under the same head of development provided that the latter scheme is also one which is eligible for Central assistance. However, there is no means of preventing, in time, the reappropriation within the same head of development from an ‘assisted scheme’ to an ‘unassisted scheme’.\nThe mechanism of the Miscellaneous Development Loan enables the States to utilize the assistance provided to them for certain purposes for quite different purposes. The disability suffered in consequence is only the conversion of a portion of the grant into a loan. This is not felt to be a big burden seeing that the original loans are serviced by further loans from the Centre.\n(f) In many cases, States are persuaded to take on projects which do not fit well with their needs and priorities. This they do because the assistance from the Centre will be forthcoming only in accordance with the pattern prescribed by it. However, the States are in a better position to assess the claims of different schemes in relation to their own needs and capacities. Such needs and capacities vary from State to State. So, if they are persuaded to implement certain schemes according to the wishes of the Centre which qualify for assistance in accordance with a rigid pattern, the result can well be a distortion of priorities from the State’s point of view.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 127,
+        "end": 245,
+        "span": "There is a large variety of patterns which cause unnecessary confusion and create a large amount of work at all levels"
+      },
+      {
+        "type": "Premise",
+        "start": 251,
+        "end": 347,
+        "span": "The procedure for the pattern of the scheme is complex and delays in decision are caused thereby"
+      },
+      {
+        "type": "Premise",
+        "start": 349,
+        "end": 448,
+        "span": "The readjustment of grants and loans in the light of actual expenditure is a time-consuming process"
+      },
+      {
+        "type": "Premise",
+        "start": 1724,
+        "end": 1827,
+        "span": "the assistance from the Centre will be forthcoming only in accordance with the pattern prescribed by it"
+      },
+      {
+        "type": "Premise",
+        "start": 1838,
+        "end": 1961,
+        "span": "the States are in a better position to assess the claims of different schemes in relation to their own needs and capacities"
+      },
+      {
+        "type": "Claim",
+        "start": 2019,
+        "end": 2253,
+        "span": "if they are persuaded to implement certain schemes according to the wishes of the Centre which qualify for assistance in accordance with a rigid pattern, the result can well be a distortion of priorities from the State’s point of view"
+      },
+      {
+        "type": "Claim",
+        "start": 14,
+        "end": 121,
+        "span": "criticisms have been made about the adoption of a uniform pattern of assistance for Centrally aided schemes"
+      },
+      {
+        "type": "Claim",
+        "start": 1607,
+        "end": 1701,
+        "span": "States are persuaded to take on projects which do not fit well with their needs and priorities"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 6
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 6
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 7
+      },
+      {
+        "type": "supports",
+        "head": 5,
+        "tail": 7
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 5
+      },
+      {
+        "type": "supports",
+        "head": 7,
+        "tail": 6
+      }
+    ]
+  },
+  {
+    "id": "paragraph_40",
+    "paragraph": "Accuracy of Budget Estimates - Expenditure\n31. Over-estimation of expenditure aggravates the evil consequences of under-estimation of revenue. Like the latter, it is partially due to the estimator's psychological approach to his task. Just as the over-cautious estimator of revenue tries to provide for a possible inability to reach his target, the spending authority, apprehending that his estimates may be pruned down at a higher level or feeling that it is safe to provide for a possible contingency of expenditure outstripping estimates, pitches his demands too high.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 47,
+        "end": 141,
+        "span": "Over-estimation of expenditure aggravates the evil consequences of under-estimation of revenue"
+      },
+      {
+        "type": "Premise",
+        "start": 235,
+        "end": 570,
+        "span": "Just as the over-cautious estimator of revenue tries to provide for a possible inability to reach his target, the spending authority, apprehending that his estimates may be pruned down at a higher level or feeling that it is safe to provide for a possible contingency of expenditure outstripping estimates, pitches his demands too high"
+      },
+      {
+        "type": "Claim",
+        "start": 160,
+        "end": 233,
+        "span": "it is partially due to the estimator's psychological approach to his task"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 2
+      }
+    ]
+  },
+  {
+    "id": "paragraph_94",
+    "paragraph": "There is some force in this criticism. The delays in settling the quantum of assistance for Centrally sponsored schemes can be removed by speeding up the decision without altering the structure and concept of assistance for such schemes. The system of providing Central assistance should be altered so that while the needs of national priorities and objectives are adequately taken care of, the States will be left with an incentive to husband their resources properly for investing them in programs suited to their own requirements, within, of course, the structure of the National Plan and subject to national priorities. There can be no getting away from the fact that planning, under our present conditions, requires Central direction, financing, and even determination, even though economic and social planning falls in the Concurrent List. Central supervision over the formulation of State Plans and their implementation cannot, therefore, be done away with. The Constitution itself embodies certain broad national objectives and also prescribes certain directive principles of State policies. The Central Government cannot, therefore, divest itself of the overall responsibility for seeing that the relevant Constitutional provisions are observed. Apart from all this, it is inevitable that the Centre should concern itself with those parts of the State Plan which flow from or which affect the execution of national policies or the overall development of the economy of the country, both in the agricultural and industrial fields. In order to encourage States to follow certain policies even in the State’s field and in the light of national objectives or policies, it has become necessary, and it will continue to be so, for the Central Government to take interest in the formulation and implementation of certain State schemes. Schemes of Central assistance to States have to cater to all these requirements, ensuring that they are framed in such a manner as not to unduly fetter the discretion of State Governments or to camp the initiative and cloud the judgment of the States in regard to matters in the State field.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 238,
+        "end": 622,
+        "span": "The system of providing Central assistance should be altered so that while the needs of national priorities and objectives are adequately taken care of, the States will be left with an incentive to husband their resources properly for investing them in programs suited to their own requirements, within, of course, the structure of the National Plan and subject to national priorities"
+      },
+      {
+        "type": "Premise",
+        "start": 39,
+        "end": 236,
+        "span": "The delays in settling the quantum of assistance for Centrally sponsored schemes can be removed by speeding up the decision without altering the structure and concept of assistance for such schemes"
+      },
+      {
+        "type": "Claim",
+        "start": 846,
+        "end": 963,
+        "span": "Central supervision over the formulation of State Plans and their implementation cannot, therefore, be done away with"
+      },
+      {
+        "type": "Premise",
+        "start": 624,
+        "end": 844,
+        "span": "There can be no getting away from the fact that planning, under our present conditions, requires Central direction, financing, and even determination, even though economic and social planning falls in the Concurrent List"
+      },
+      {
+        "type": "Claim",
+        "start": 1100,
+        "end": 1253,
+        "span": "The Central Government cannot, therefore, divest itself of the overall responsibility for seeing that the relevant Constitutional provisions are observed"
+      },
+      {
+        "type": "Premise",
+        "start": 965,
+        "end": 1098,
+        "span": "The Constitution itself embodies certain broad national objectives and also prescribes certain directive principles of State policies"
+      },
+      {
+        "type": "Claim",
+        "start": 1539,
+        "end": 1836,
+        "span": "In order to encourage States to follow certain policies even in the State’s field and in the light of national objectives or policies, it has become necessary, and it will continue to be so, for the Central Government to take interest in the formulation and implementation of certain State schemes"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 5,
+        "tail": 4
+      }
+    ]
+  },
+  {
+    "id": "paragraph_82",
+    "paragraph": "We have outlined earlier in this chapter the present procedure for the finalization of the Annual Plans. The whole process is crammed into three days for each State and two days for each Union Territory, and is a race against time. Decisions are taken in a great hurry. The number of Working Groups is very large, and the Commission’s own representation on them is often at a lower level, for the reason that the Commission does not have enough senior officers to work on these Groups. There is an attempt to cover too wide a ground and in too much detail. A large number of State officials come to Delhi every year, and the time and the money spent on the whole exercise are hardly commensurate with the results achieved. We, therefore, consider that a thorough overhaul of the present procedures is necessary. With the constitution of Planning Boards in the States and Planning Cells in the Central Ministries, the detailed preparation of plan programmes, within the broad guidelines given by the Commission, would be the responsibility of the Boards and Planning Cells. The problem really is one of matching the annual plans to the resources available and of ensuring that each Annual Plan is a surer step towards the realization and fulfillment of the Five Year Plan as a whole. The Central Ministries and the Planning Commission will only have to ensure that optimum progress is made to achieve the Plan targets within available resources.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 752,
+        "end": 810,
+        "span": "a thorough overhaul of the present procedures is necessary"
+      },
+      {
+        "type": "Premise",
+        "start": 557,
+        "end": 721,
+        "span": "A large number of State officials come to Delhi every year, and the time and the money spent on the whole exercise are hardly commensurate with the results achieved"
+      },
+      {
+        "type": "Premise",
+        "start": 270,
+        "end": 484,
+        "span": "The number of Working Groups is very large, and the Commission’s own representation on them is often at a lower level, for the reason that the Commission does not have enough senior officers to work on these Groups"
+      },
+      {
+        "type": "Premise",
+        "start": 105,
+        "end": 230,
+        "span": "The whole process is crammed into three days for each State and two days for each Union Territory, and is a race against time"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_71",
+    "paragraph": "In view of the specialized nature of their functions, the Planning Cells should be suitably staffed with technical and professional expertise. The Cell should be small in size and be headed by a senior technical officer or a Joint Secretary, as may be appropriate. It should function under the overall supervision of the Secretary.",
+    "components": [],
+    "relations": []
+  },
+  {
+    "id": "paragraph_151",
+    "paragraph": "At the operational level, planning cannot be divorced from implementation. A District Plan would necessarily have to identify the particular potentialities of development, assess its crucial needs, and formulate specific measures to exploit local resources and meet local needs. The best arrangement would be for the same set of persons responsible for implementation to also be made responsible for planning. Therefore, we would like the work relating to planning at the District level to be handled by the developmental setup in the district.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 73,
+        "span": "At the operational level, planning cannot be divorced from implementation"
+      },
+      {
+        "type": "Premise",
+        "start": 75,
+        "end": 277,
+        "span": "A District Plan would necessarily have to identify the particular potentialities of development, assess its crucial needs, and formulate specific measures to exploit local resources and meet local needs"
+      },
+      {
+        "type": "Premise",
+        "start": 279,
+        "end": 408,
+        "span": "The best arrangement would be for the same set of persons responsible for implementation to also be made responsible for planning"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_47",
+    "paragraph": "It has been noticed that despite the repeated instructions of the Finance Ministry, instances persist of departments and organizations not surrendering the surplus funds in time. This may be partly because executive authorities are not aware of the state of expenditure and the progressive total of expenditure against their allotment. The remedy in that case would be to improve and streamline their accounting and budgeting arrangement, a point which has been dealt with in some detail elsewhere in this report. We recognize, however, that there is also a psychological factor behind the reluctance to surrender funds in time and if the Ministries or project authorities could be given some assurance that underspending in one year would not prejudice the budget estimates for next year, the department’s reluctance to surrender funds would tend to diminish.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 25,
+        "end": 177,
+        "span": "despite the repeated instructions of the Finance Ministry, instances persist of departments and organizations not surrendering the surplus funds in time"
+      },
+      {
+        "type": "Premise",
+        "start": 179,
+        "end": 334,
+        "span": "This may be partly because executive authorities are not aware of the state of expenditure and the progressive total of expenditure against their allotment"
+      },
+      {
+        "type": "Premise",
+        "start": 542,
+        "end": 859,
+        "span": "there is also a psychological factor behind the reluctance to surrender funds in time and if the Ministries or project authorities could be given some assurance that underspending in one year would not prejudice the budget estimates for next year, the department’s reluctance to surrender funds would tend to diminish"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_1",
+    "paragraph": "Measures for regulating economic activities are inescapable in planned economy where the free market cannot be depended upon to bring about the canalisation of resources in socially beneficent directions or always subserve larger public interests. Controls are, therefore, unavoidable. However, controls have to be devised to serve particular purpose and do not have to be imposed for their own sake. Too much of control—either through the regulation of controlled activity down to its minutest detail or through the extension of control to too many activities and things— is apt to create fresh problems without satisfactorily solving those for which it is intended. Controls tend to put strain on the administrative machinery, add to its cost, make for procedural delays and often open out possibilities for favouritism and corruption. Mankind loves freedom and immunity from interference and will put up with encroachment only under painful necessity when convinced of its need. Too much of it would thus promote resistance, put premium on evasion and minimise, if not negative, chances of success. It should also be noted that while strict discipline is essential to the growth of strong democracy, rigorous regimentation will be detrimental, even fatal. multiplicity of controls is also likely to impede investment and production and thus ultimately defeat its very objective. The number of direct controls should, therefore, be restricted to the minimum required and confined mainly to strategic areas and “growth points”.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 401,
+        "end": 666,
+        "span": "Too much of control—either through the regulation of controlled activity down to its minutest detail or through the extension of control to too many activities and things— is apt to create fresh problems without satisfactorily solving those for which it is intended"
+      },
+      {
+        "type": "Premise",
+        "start": 668,
+        "end": 836,
+        "span": "Controls tend to put strain on the administrative machinery, add to its cost, make for procedural delays and often open out possibilities for favouritism and corruption"
+      },
+      {
+        "type": "Premise",
+        "start": 1259,
+        "end": 1380,
+        "span": "multiplicity of controls is also likely to impede investment and production and thus ultimately defeat its very objective"
+      },
+      {
+        "type": "Claim",
+        "start": 1382,
+        "end": 1527,
+        "span": "The number of direct controls should, therefore, be restricted to the minimum required and confined mainly to strategic areas and “growth points”"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 3
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 3
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 3
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_2",
+    "paragraph": "Thus, after the Plan has been formulated the overall responsibility for its execution rests with the Ministries concerned which have full control over the operations relating to their part of the Plan. There is, however, no central point from which it can be ensured that all sectors of the economy move forward in unison according to the Plan, and action is taken to apply corrective measures where deviations from the Plan are noted, indicating suitable alterations in the Plan in the event of persistent deviations. The absence of such focal point has resulted in tendency to let things drift in an un-co-ordinated manner, tendency which is fatal to planning. We have given considerable thought to this problem and have come to the conclusion that this basic deficiency must be remedied.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 519,
+        "end": 661,
+        "span": "The absence of such focal point has resulted in tendency to let things drift in an un-co-ordinated manner, tendency which is fatal to planning"
+      },
+      {
+        "type": "Claim",
+        "start": 751,
+        "end": 789,
+        "span": "this basic deficiency must be remedied"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 1
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_3",
+    "paragraph": "Quoting the Monopolies Inquiry Commission the Study ‘Team has expressed the view that the system of control in the shape of industrial licensing has restricted the freedom of entry and thereby helped concentration of economic power. We, however, do not fully agree with this view. Industrial licensing, in our view, can only help regulate the direction of investment, secure the industrial priorities and targets of production and bring round an orderly growth of the industries within the frame-work of the overall policies as set out in the Industrial Policy Resolution. The prevention of concentration of economic power and other socio-economic objectives could be achieved more effectively through economic and fiscal policies of the Government and not through the licensing mechanism.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 86,
+        "end": 231,
+        "span": "the system of control in the shape of industrial licensing has restricted the freedom of entry and thereby helped concentration of economic power"
+      },
+      {
+        "type": "Claim",
+        "start": 233,
+        "end": 279,
+        "span": "We, however, do not fully agree with this view"
+      },
+      {
+        "type": "Premise",
+        "start": 281,
+        "end": 571,
+        "span": "Industrial licensing, in our view, can only help regulate the direction of investment, secure the industrial priorities and targets of production and bring round an orderly growth of the industries within the frame-work of the overall policies as set out in the Industrial Policy Resolution"
+      },
+      {
+        "type": "Premise",
+        "start": 573,
+        "end": 788,
+        "span": "The prevention of concentration of economic power and other socio-economic objectives could be achieved more effectively through economic and fiscal policies of the Government and not through the licensing mechanism"
+      }
+    ],
+    "relations": [
+      {
+        "type": "attacks",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 1
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_4",
+    "paragraph": "We are in favour of strategy of ‘free areas’ for industrial activity so long as no claims are made for foreign exchange or support from public financial institutions. The basic objective should be that industrial licensing should be confined only to those fields where foreign exchange and institutional finance are required in large measure. At present, the control-ridden atmosphere has made the industrialist in the private sector passive individual dependent on public institutions for almost everything. This attitude of dependence on State assistance, though somewhat traditional in country ruled for centuries by authoritarian regimes, is inimical to progress and this ought to change in the interests of the country’s welfare and progress. If an individual can raise resources on his own in these free areas, as in fact happened during the earlier phase of our industrial development, no regulations should be allowed to come in his way. This will remove the deadening effect on enterpreneurial activity and bring about great spurt in indigenous manufacture and import substitution. It will also be very powerful stimulus for tapping the unused resources of credit and available technical know-how.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 202,
+        "end": 341,
+        "span": "industrial licensing should be confined only to those fields where foreign exchange and institutional finance are required in large measure"
+      },
+      {
+        "type": "Premise",
+        "start": 509,
+        "end": 746,
+        "span": "This attitude of dependence on State assistance, though somewhat traditional in country ruled for centuries by authoritarian regimes, is inimical to progress and this ought to change in the interests of the country’s welfare and progress"
+      },
+      {
+        "type": "Premise",
+        "start": 946,
+        "end": 1089,
+        "span": "This will remove the deadening effect on enterpreneurial activity and bring about great spurt in indigenous manufacture and import substitution"
+      },
+      {
+        "type": "Premise",
+        "start": 1091,
+        "end": 1205,
+        "span": "It will also be very powerful stimulus for tapping the unused resources of credit and available technical know-how"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_5",
+    "paragraph": "There is some force in the latter argument put forward by the Team. We, however, feel that the logic of the basic approach suggested by it is too strong to be ignored. The development of commerce and the growth of industry are so intimately connected that their segregation into two different Ministries, supplemented even with the best possible arrangements for co-ordination, would make it difficult to formulate integrated industrial and commercial policies. What is, therefore, required is combined Ministry of Com- merce and Industry. This combined Ministry should be responsible for policy formulation, overseeing generally how it is executed and the overall direction of development of industry and promotion of trade. It should not have direct responsibility for the running of any public sector industrial undertakings. The administrative control over such undertakings which now rest with the Department of Industrial Development should be transferred to other appropriate Ministries.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 168,
+        "end": 460,
+        "span": "The development of commerce and the growth of industry are so intimately connected that their segregation into two different Ministries, supplemented even with the best possible arrangements for co-ordination, would make it difficult to formulate integrated industrial and commercial policies"
+      },
+      {
+        "type": "Claim",
+        "start": 462,
+        "end": 538,
+        "span": "What is, therefore, required is combined Ministry of Com- merce and Industry"
+      },
+      {
+        "type": "Claim",
+        "start": 726,
+        "end": 827,
+        "span": "It should not have direct responsibility for the running of any public sector industrial undertakings"
+      },
+      {
+        "type": "Claim",
+        "start": 829,
+        "end": 993,
+        "span": "The administrative control over such undertakings which now rest with the Department of Industrial Development should be transferred to other appropriate Ministries"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 3
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_6",
+    "paragraph": "The Group has given special attention to the safety aspect of coal industry. Under the provisions of the Mines Act, 1952, and the Coal Mines Regulations, 1957, the Chief Inspector of Mines enforces the safety rules in all mines including coal mines. The Group feels that the considerations of safety and those of conservation are so inextricably inter-related that by far the best arrangement would be for the Coal Board to assume direct responsibility for both, We do not subscribe to this view. The enforcement of safety regulations has necessarily to be outside the purview of an organisation which is exclusively of regulatory or executive character. The Chief Inspector of Mines could, however, also be associated with the Board when questions of safety are taken up. We do not think that more than this would be necessary or even desirable.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 365,
+        "end": 461,
+        "span": "by far the best arrangement would be for the Coal Board to assume direct responsibility for both"
+      },
+      {
+        "type": "Claim",
+        "start": 463,
+        "end": 495,
+        "span": "We do not subscribe to this view"
+      },
+      {
+        "type": "Premise",
+        "start": 497,
+        "end": 653,
+        "span": "The enforcement of safety regulations has necessarily to be outside the purview of an organisation which is exclusively of regulatory or executive character"
+      }
+    ],
+    "relations": [
+      {
+        "type": "attacks",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_7",
+    "paragraph": "Such regulation may, however, worsen the situation instead of bettering it, if it disregards its full economic implications in fields other than the one in which it is made to operate. Therefore, the tendency on the part of Ministries, in recent years, to resort to ad hoc committees for price determination is to be deplored. Further, direct physical control is not desirable except in the case of commodities which are basic to human needs and which are in acute short supply. For the rest, price discipline has to be achieved through sophisticated methods involving continuous watch-dog operations, and cost-studies by central body leading to the creation of healthy economic atmosphere in which efficiency in the use of resources is sought after as necessary and desirable goal of industry. This body should work continuously in the light of a_ clearly enunciated policy on prices which should replace the present ad hocism in the realm of pricing.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 0,
+        "end": 183,
+        "span": "Such regulation may, however, worsen the situation instead of bettering it, if it disregards its full economic implications in fields other than the one in which it is made to operate"
+      },
+      {
+        "type": "Claim",
+        "start": 196,
+        "end": 325,
+        "span": "the tendency on the part of Ministries, in recent years, to resort to ad hoc committees for price determination is to be deplored"
+      },
+      {
+        "type": "Claim",
+        "start": 493,
+        "end": 793,
+        "span": "price discipline has to be achieved through sophisticated methods involving continuous watch-dog operations, and cost-studies by central body leading to the creation of healthy economic atmosphere in which efficiency in the use of resources is sought after as necessary and desirable goal of industry"
+      },
+      {
+        "type": "Claim",
+        "start": 795,
+        "end": 951,
+        "span": "This body should work continuously in the light of a_ clearly enunciated policy on prices which should replace the present ad hocism in the realm of pricing"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 3
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_8",
+    "paragraph": "The Working Group (D) has stated that it would have very much liked if the recommendations of the Commission relating to price determination were made statutorily binding on Government subject to any specific item being referred back to the Commission for further investigation in case Parliament found it necessary to do so on important grounds. The Group, however, feels that proposal on these lines would be too “bold” in the present conditions. It has, therefore, made less drastic suggestion, viz., that the recommendations relating to price determination should be given the highest consideration and dissented from, if at all, rarely. As regards all other functions, the role of the Commission, according to the Group, would be of an advisory nature. We have carefully considered the Group’s remarks regarding the treatment to be given to the proposed Commission’s recommendations on prices and find ourselves in disagreement with its approach. Any Commission, however, high-powered it may be, is after all appointed by the Government to assist it in taking decisions and framing legislation. Therefore, the role of the Commission can only be advisory. In the Parliamentary system of Government of the type we have in our country, no authority can have over-riding power in the executive field above Parliament and the Cabinet. We would, therefore, like to stress the essentially advisory role of the Commission with regard to all of its functions. It is needless to emphasise that the advice should be entitled to serious consideration and where Government differs from it, it would have to convince Parliament and the people of the justification for doing so.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 71,
+        "end": 184,
+        "span": "the recommendations of the Commission relating to price determination were made statutorily binding on Government"
+      },
+      {
+        "type": "Claim",
+        "start": 1111,
+        "end": 1158,
+        "span": "the role of the Commission can only be advisory"
+      },
+      {
+        "type": "Premise",
+        "start": 1160,
+        "end": 1333,
+        "span": "In the Parliamentary system of Government of the type we have in our country, no authority can have over-riding power in the executive field above Parliament and the Cabinet"
+      }
+    ],
+    "relations": [
+      {
+        "type": "attacks",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_9",
+    "paragraph": "suggestion has often been made that actual allotment of permits and licences should be entrusted either to quasi-judicial autonomous board or to an association of industrialists. It has been argued that such method for the distribution of permits and licences would inspire confidence in the public. We are not in sympathy with this suggestion. The executive Government cannot divest itself of the responsibility for the operation of physical controls. Apportionment of foreign exchange and licensing of imports are conditioned by several factors which have to be taken into consideration having in view the needs of planned development, .g., balanced regional development, export promotion, avoidance of monopolies, import substitution, etc. quasi-judicial autonomous body or body consisting only of industrialists can hardly be able to cencern itself with these factors when distributing licences and permits. We think that there are advantages in combining at governmental level the powers relating to rule-making, licensing, inspection, etc. We do not therefore agree that the power to issue licenses or permits should be transferred to quasi-judicial body or body of industrialists. For reasons of similar nature, we also do not agree with the idea that licences should be auctioned in free market so that the scarcity value of foreign exchange might be realised by Government. We, however, propose later in this chapter safeguard against arbitrariness and injustice by authority.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 36,
+        "end": 177,
+        "span": "actual allotment of permits and licences should be entrusted either to quasi-judicial autonomous board or to an association of industrialists"
+      },
+      {
+        "type": "Claim",
+        "start": 300,
+        "end": 343,
+        "span": "We are not in sympathy with this suggestion"
+      },
+      {
+        "type": "Premise",
+        "start": 345,
+        "end": 451,
+        "span": "The executive Government cannot divest itself of the responsibility for the operation of physical controls"
+      },
+      {
+        "type": "Premise",
+        "start": 743,
+        "end": 910,
+        "span": "quasi-judicial autonomous body or body consisting only of industrialists can hardly be able to cencern itself with these factors when distributing licences and permits"
+      }
+    ],
+    "relations": [
+      {
+        "type": "attacks",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 1
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_10",
+    "paragraph": "We are not in favour of ECGC diversifying its activities to include supplementary finance. Direct financing is essentially an area of commercial banks and specialised credit institutions. The ECGC is only credit insurer and guarantor of risk. The two areas of business, namely, giving export credit and guaranteeing credit and risk are entirely different. Export credit relates to the creditworthiness of the exporters while credit guarantee is related to the place of destination of exports.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 89,
+        "span": "We are not in favour of ECGC diversifying its activities to include supplementary finance"
+      },
+      {
+        "type": "Premise",
+        "start": 91,
+        "end": 186,
+        "span": "Direct financing is essentially an area of commercial banks and specialised credit institutions"
+      },
+      {
+        "type": "Premise",
+        "start": 188,
+        "end": 241,
+        "span": "The ECGC is only credit insurer and guarantor of risk"
+      },
+      {
+        "type": "Premise",
+        "start": 243,
+        "end": 354,
+        "span": "The two areas of business, namely, giving export credit and guaranteeing credit and risk are entirely different"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_11",
+    "paragraph": "While we are in agreement with the ideas underlying these proposals, we are not in favour of passing law as suggested. Such law would unduly fetter the exercise of discretion by Government in approving foreign collaboration agreements. As regards nationalisation, we are, in principle, opposed to the writing of guarantees of the type suggested by the Working Group into the law of the country.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 69,
+        "end": 117,
+        "span": "we are not in favour of passing law as suggested"
+      },
+      {
+        "type": "Premise",
+        "start": 119,
+        "end": 234,
+        "span": "Such law would unduly fetter the exercise of discretion by Government in approving foreign collaboration agreements"
+      },
+      {
+        "type": "Claim",
+        "start": 264,
+        "end": 393,
+        "span": "we are, in principle, opposed to the writing of guarantees of the type suggested by the Working Group into the law of the country"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_12",
+    "paragraph": "Though the procedure outlined above limits the period of consideration of capital issues proposal to one month, we do not see any reason why this procedure should at all be necessary in all these cases which actually satisfy the conditions laid down by the Exemption Order. The Controller of Capital Issues need not spend his time in verifying whether the issue proposals satisfy the conditions. It may be left to the companies to make the issues if they are satisfied that the necessary conditions have been fulfilled. They will have to bear the responsibility for the consequences of the infringement of any of the conditions. The Controller of Capital Issues has, of course to see that the rates of interest on debentures, of the preference shares dividends, and of the timing of the big issues are in accordance with the Government’s policy.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 112,
+        "end": 272,
+        "span": "we do not see any reason why this procedure should at all be necessary in all these cases which actually satisfy the conditions laid down by the Exemption Order"
+      },
+      {
+        "type": "Premise",
+        "start": 396,
+        "end": 518,
+        "span": "It may be left to the companies to make the issues if they are satisfied that the necessary conditions have been fulfilled"
+      },
+      {
+        "type": "Premise",
+        "start": 520,
+        "end": 627,
+        "span": "They will have to bear the responsibility for the consequences of the infringement of any of the conditions"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_13",
+    "paragraph": "minority of the Working Group () is inclined to the view that every individual case involving exercise of discretion by Government should be referred to the Advisory Committee for advice. In its opinion matters which require the advice of outside bodies would fall into two types, namely, those involving technical or quasi-technical problems and those concerned with the exercise of discretionary executive powers. No general principles or guidelines could be formulated for dealing with the latter type of cases. It could, therefore, be valuable safeguard to all concerned, if decisions involving the use of discretionary powers were taken on the considered advice of body outside the administration. We do not agree with this view. If no general principles or guidelines can be formulated in dealing with cases involving discretion, consultation with an outside body will be pointless. Such consultations will only lead to the substitution of one unguided discretion by another unguided discretion. We are, therefore, of the view that attempts should be made to evolve guidelines even in respect of matters involving discretion and that for this purpose the Advisory Committee should be consulted. Cases which deviate from the guidelines should, as matter of course, be referred to the Advisory Committee. Government may also refer to the Committee any other important matter not covered by those for which guidelines are given.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 62,
+        "end": 186,
+        "span": "every individual case involving exercise of discretion by Government should be referred to the Advisory Committee for advice"
+      },
+      {
+        "type": "Claim",
+        "start": 703,
+        "end": 733,
+        "span": "We do not agree with this view"
+      },
+      {
+        "type": "Premise",
+        "start": 735,
+        "end": 887,
+        "span": "If no general principles or guidelines can be formulated in dealing with cases involving discretion, consultation with an outside body will be pointless"
+      },
+      {
+        "type": "Premise",
+        "start": 889,
+        "end": 1000,
+        "span": "Such consultations will only lead to the substitution of one unguided discretion by another unguided discretion"
+      }
+    ],
+    "relations": [
+      {
+        "type": "attacks",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 1
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_14",
+    "paragraph": "We are not inclined to agree with this suggestion. We welcome the introduction of the principle of collective decision at top levels in certain types of situations of which the cases arising in Company Law Administration furnish good examples. It is in the light of this principle that we have recommended in another part of this report the setting up of Development Boards for Textiles and Coal. We understand that while the Members can dispose of certain types of cases allocated to them, decision on important matters and subjects are taken by the entire Board. This appears to be satisfactory arrangement and may be continued.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 49,
+        "span": "We are not inclined to agree with this suggestion"
+      },
+      {
+        "type": "Premise",
+        "start": 416,
+        "end": 563,
+        "span": "while the Members can dispose of certain types of cases allocated to them, decision on important matters and subjects are taken by the entire Board"
+      },
+      {
+        "type": "Claim",
+        "start": 565,
+        "end": 629,
+        "span": "This appears to be satisfactory arrangement and may be continued"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_15",
+    "paragraph": "The Working Group () has suggested that in the interest of efficiency and purposive administration of not only the Companies Act but also of the other related enactments dealing with carital issues, stock exchanges, the Financial Corporations, the Life Insurance Corporation and the Unit Trust all, these subjects should be administered under the broad policy guidance of one and the same Ministry. It then envisages setting up of an integrated Ministry dealing with all these subjects to which the work relating to the Industries (Development and Regulation) Act concerning the investigation of companies in distress should be transferred. We are not convinced of the need to put all these subjects under separate Ministry. Nor are we convinced of the need of subjects other than Company Law Administration being administered in close proximity with the Company Law Administration. Capital issues control throws up issues which are mainly for the Finance Ministry to consider. It does not deal with the administration of companies; it has only to implement Government’s financial policy with regard to investments, interest rates, etc. Similarly, the Financial Corporations are banking institutions par excellence and they have very little to do with company administration. The Unit Trust, again, is an instrument for the achievement of Government’s economic policy relating to channelling of funds into selected investment areas. Similarly, activities of the Life Insurance Corporation hardly concern company administration. part of its investment is no doubt being made in companies’ securities, but this does not mean that the administration of Life Insurance should be done in close association with the administration of company law. Thus, we do not see any compelling reason for bringing the above four subjects in close association with the Company Law Administration. There may; however, be some justification for bringing Stock Exchange Regulation into close relationship with the Company Law Administration, and to this extent we agree with the Working Group.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 294,
+        "end": 397,
+        "span": "all, these subjects should be administered under the broad policy guidance of one and the same Ministry"
+      },
+      {
+        "type": "Claim",
+        "start": 641,
+        "end": 723,
+        "span": "We are not convinced of the need to put all these subjects under separate Ministry"
+      },
+      {
+        "type": "Premise",
+        "start": 883,
+        "end": 976,
+        "span": "Capital issues control throws up issues which are mainly for the Finance Ministry to consider"
+      },
+      {
+        "type": "Premise",
+        "start": 1148,
+        "end": 1274,
+        "span": "the Financial Corporations are banking institutions par excellence and they have very little to do with company administration"
+      }
+    ],
+    "relations": [
+      {
+        "type": "attacks",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 1
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_16",
+    "paragraph": "Direct Taxes which play vital role in achieving the socio-economic goals of the nation constitute very important area of Central Administration. in this report, we have devoted attention mainly to the administra- tion of the tax system rather than to the subject matter of taxation. 4. The knotty problem which confronts the Income-tax Department is the growth of arrears of assessment and collections. We have, therefore, started with recommendations which seek to liquidate the arrears as early as possible and to prevent their further accumulation. The strategy pro- posed is to adopt summary methods of disposal of the small income cases and to devote better attention to the bigger ones. new method has been proposed in this connection. It is to arrive at prior agreement relating to the assessment for three years at time in cases which involve very smail business incomes. For cases involving higher incomes, simplification of law and procedure have been suggested, so that they could be disposed of at quicker pace than at present. Dealing with uncollected demands, we have drawn attention to demands which are clearly irrecoverable and suggested programme of an expeditious write-off of such demands on the basis of recommendations of reviewing bodies which include senior officers. We have also recommended that the recovery work which is now being carried on in many of the States by the State Governments be transferred to the Income- tax Department itself.",
+    "components": [],
+    "relations": []
+  },
+  {
+    "id": "paragraph_new_17",
+    "paragraph": "Assessees have to be helped rather than harassed. After all, they constitute considerable section of our pay-masters. The hierarchy of officials have to work with new spirit of helping and assisting them. Instructions may, if necessary, be issued to this effect. To help the asses- sees. we have recommended the following facilities : () Publication of basic tax-literature simple and easily understand- le; and (ii) opening of Collection counters in the Income-tax Offices them- selves and maintenance of Personal Ledger accounts for the assessees in the bigger cities.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 48,
+        "span": "Assessees have to be helped rather than harassed"
+      },
+      {
+        "type": "Premise",
+        "start": 61,
+        "end": 116,
+        "span": "they constitute considerable section of our pay-masters"
+      },
+      {
+        "type": "Claim",
+        "start": 118,
+        "end": 203,
+        "span": "The hierarchy of officials have to work with new spirit of helping and assisting them"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 2
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_18",
+    "paragraph": "Direct Taxes constitute one of the most important areas in the field of Central Administration. Besides bringing in sizeable amount of revenue to the Government, they play vital role in securing the national objective of so distributing the ownership and control of the material resources of the community as best to “subserve the common good”. The principle of equity, conceived in the broadest sense, underlies the Direct Taxes struc- ture. Thus Income-tax, the most important of the Direct Taxes, in its attempt to secure equity in the incidence of that tax takes into account the circumstances surrounding the emergence of the income subject to tax, .g., whether it is earned by the unaided efforts of single individual, or collecti- vely through firm or corporation; what outlay has been made in the shape of men, material and machinery. This inevitably leads to an elaboration of the substantive law relating to assessment. Again, equity requires that the income-tax burden on an individual be related to his ability to pay. This objective is —— to be achieved through progressive rate structure, the incemes in the higher brackets bearing rate of tax greater in proportion than to corresponding incomes in the lower brackets. Thus, the larger the income, the greater the tax incidence. This unfortunately leads to mic at avoidance as well as evasion. Whether it is avoidance or evasion, the It on the society is just the same. The law has, therefore, from time to time, been further elaborated with view to plugging loopholes and intensifying penal action against evaders. In this process of the elaboration of Jaw, things are carried to such length that quite large number of assessees who have comparatively smaller incomes are subjected to vexatious procedures based on various legal requirements without any significant advantage to revenue. Any refinements of law, in any case, have but little effect on the unscrupulous evader, who does not restrict himself to clever means to take advantage of loopholes in the law, but practices downright concealment.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 1434,
+        "end": 1578,
+        "span": "The law has, therefore, from time to time, been further elaborated with view to plugging loopholes and intensifying penal action against evaders"
+      },
+      {
+        "type": "Claim",
+        "start": 1580,
+        "end": 1851,
+        "span": "In this process of the elaboration of Jaw, things are carried to such length that quite large number of assessees who have comparatively smaller incomes are subjected to vexatious procedures based on various legal requirements without any significant advantage to revenue"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 1
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_19",
+    "paragraph": "Over the two decades there has been plethora of amendments of the law relating to Income-tax. In 1961, the whole of the Income-tax Act was recast, the provisions arranged in logical sequence, and an attempt was made to express the law in language that could be understcod without much difficulty. Hopes were expressed and assurances were given that the provisions of the law would remain stable for some time at least. How- ever, in the years that followed, more than 400 amendments were introduced. The Administration naturally has been finding it difficult to keep pace with this incessant change in law. Further, the number of persons falling with- in the taxable category has progressively been increasing over the years as consequence of the general rise in the tempo of economic activity in the country. In this context, the Income-tax Department is also handicapped by its cumbersome procedures based on considerations’ of technical se Consequently, there has accumulated vast amount of arrears. There is also genera] deterioration in public relations.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 500,
+        "end": 605,
+        "span": "The Administration naturally has been finding it difficult to keep pace with this incessant change in law"
+      },
+      {
+        "type": "Premise",
+        "start": 616,
+        "end": 808,
+        "span": "the number of persons falling with- in the taxable category has progressively been increasing over the years as consequence of the general rise in the tempo of economic activity in the country"
+      },
+      {
+        "type": "Premise",
+        "start": 827,
+        "end": 942,
+        "span": "the Income-tax Department is also handicapped by its cumbersome procedures based on considerations’ of technical se"
+      },
+      {
+        "type": "Claim",
+        "start": 943,
+        "end": 1001,
+        "span": "Consequently, there has accumulated vast amount of arrears"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 3
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 3
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 3
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_20",
+    "paragraph": "There is no doubt that the tax law affects intimately vast number of citizens whose contribution to national wealth and national enterprises of different types is of importance to national well-being. While it is necessary that, on the one side, loophole of avoidance are closed and con- cealment of incomes is dealt with drastically, it is equally important that, on the other, the honest citizen—and he is in larger majority—is not unduly harassed by being required to comply with procedures irksome and irritating to the point of becoming disincentives. This important psychological factor sO necessary to secure public cooperation in the enforcement of income- tax and other direct taxation laws deserves particular attention.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 23,
+        "end": 199,
+        "span": "the tax law affects intimately vast number of citizens whose contribution to national wealth and national enterprises of different types is of importance to national well-being"
+      },
+      {
+        "type": "Claim",
+        "start": 335,
+        "end": 555,
+        "span": "it is equally important that, on the other, the honest citizen—and he is in larger majority—is not unduly harassed by being required to comply with procedures irksome and irritating to the point of becoming disincentives"
+      },
+      {
+        "type": "Claim",
+        "start": 557,
+        "end": 729,
+        "span": "This important psychological factor sO necessary to secure public cooperation in the enforcement of income- tax and other direct taxation laws deserves particular attention"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 2
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_21",
+    "paragraph": "The Group has, in this connection, examined suggestion that the number of small cases could considerably be reduced ge! the maxi- mum limit of income which is exempt from tax. It come to the conclusion that though the suggestion looks attractive, it will create more problems than what it expects to solve. We agree with the Group’s ap- proach, particularly, where it refers to the need in democratic set-up for citizens to feel that they have directly contributed to the Exchequer. We also agree with the Group’s view that pervasive tax consciousness is necessary for building up healthy attitude against tax evasion.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 247,
+        "end": 305,
+        "span": "it will create more problems than what it expects to solve"
+      },
+      {
+        "type": "Premise",
+        "start": 378,
+        "end": 481,
+        "span": "the need in democratic set-up for citizens to feel that they have directly contributed to the Exchequer"
+      },
+      {
+        "type": "Premise",
+        "start": 524,
+        "end": 617,
+        "span": "pervasive tax consciousness is necessary for building up healthy attitude against tax evasion"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_22",
+    "paragraph": "Though the Commission would not in principle agree to system of compounding in general, they consider scheme of assessment based on prior agreement on the lines proposed by the Group worthy of trial in the case of persons with very small taxable incomes, who are not likely to maintain detailed accounts, .g., small shop-keepers, hawkers and ven- dors. This method should apply only to marginal cases, say, where the taxable income is estimated not to exceed Rs. 7,500/-. This method will, of course, provide only means of preventing the future accumulation of cases involving very small income but will not solve the problem of arrears which have already accumulated. Further, the scheme will require careful study of the procedural mechanics involved and it may take some time before it is given start. Meanwhile, we recommend for adoption method of dealing with small cases, which, while expediting their disposal, will not create serious risk to revenue.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 472,
+        "end": 667,
+        "span": "This method will, of course, provide only means of preventing the future accumulation of cases involving very small income but will not solve the problem of arrears which have already accumulated"
+      },
+      {
+        "type": "Premise",
+        "start": 678,
+        "end": 803,
+        "span": "the scheme will require careful study of the procedural mechanics involved and it may take some time before it is given start"
+      },
+      {
+        "type": "Claim",
+        "start": 816,
+        "end": 957,
+        "span": "we recommend for adoption method of dealing with small cases, which, while expediting their disposal, will not create serious risk to revenue"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 2
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_23",
+    "paragraph": "We agree that audit by qualified Chartered Accountants would be helpful in relieving the assessing authority of the need to make routine checks and enabling him to concentrate on the broader aspects of the determination of the assessees’ correct liability. However, we are not sure whether audit made compulsory by law would not delay the submission of returns. Further, the number of Chartered Accountants being limited, it may not be possible for all assessees to secure their services except at heavy cost or at the cost of detailed scrutiny. The objective which the Group has in mind can be achieved if the provisions of rule 12—of the Income-tax Rules, 1962 are enforced after amending it to provide for the information as set out in para 2.16 of the Group’s report.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 266,
+        "end": 360,
+        "span": "we are not sure whether audit made compulsory by law would not delay the submission of returns"
+      },
+      {
+        "type": "Premise",
+        "start": 371,
+        "end": 544,
+        "span": "the number of Chartered Accountants being limited, it may not be possible for all assessees to secure their services except at heavy cost or at the cost of detailed scrutiny"
+      },
+      {
+        "type": "Claim",
+        "start": 546,
+        "end": 770,
+        "span": "The objective which the Group has in mind can be achieved if the provisions of rule 12—of the Income-tax Rules, 1962 are enforced after amending it to provide for the information as set out in para 2.16 of the Group’s report"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 2
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_24",
+    "paragraph": "Under the provisions of the Income-tax Act, the Income-tax Officer may. in his discretion, allow an assessee to defer payment of an amount of © tax under dispute in an appeal before the Appellate Assistant Commissioner till the appeal is disposed of.. No power has been given to the Income-tax Officer or to any other Income-tax authority to stay collection of tax when appeals are preferred to the Appellate Tribunal, the High Court or the Supreme Court. The Direct Taxes Administration Enquiry Committee which consideréd the question whether such an express power should be given to the authorities to stay collection of tax when appeals are preferred to the Appellate Tribunal or higher courts, expressed itself against such provision on the ground that it would encourage assessees to file frivolous appeals merely with view to obtaining time for payment of tax and also on the ground that it would involve duplication of work of the appellate authorities who will have to deal with the cases twice, once when an appli- cation is made for stay of collection and again when the cases are heard on merits for disposal. In spite of the absence of the specific provision en- abling the authorities to give extension of time, the prevalent trend of opinion appears to bé that an appellate authority has an inherent jurisdiction to entertain positions for stay of tax in regard to matters on appeal. It would appear that the appellate authorities need not distinguish between the amount disputed in appeal and the undisputed amount. There is really no case for the postponement of the payment of tax on the income in respect of which there is no dispute.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 1419,
+        "end": 1529,
+        "span": "the appellate authorities need not distinguish between the amount disputed in appeal and the undisputed amount"
+      },
+      {
+        "type": "Claim",
+        "start": 1531,
+        "end": 1651,
+        "span": "There is really no case for the postponement of the payment of tax on the income in respect of which there is no dispute"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 1
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_25",
+    "paragraph": "The factors set forth in (), (d) and (¢) of para 1 and the unrealistic demands raised in several cases have led to large accumulation of arrears which, in fact, are irrecoverable. No useful purpose is secured by carrying in the books such irrecoverable arrears, which only create misleading picture of the recoverable content of these arrears. The P aon one: to do, in the circumstances, is to write off the irrecoverable demands. ‘There is, however, reluctance to write off demands—reluctance which is attributed by the Group to fear among the Income-tax authorities that their action in writing off would be open to criticism in Parliament and elsewhere. This fear should be removed by an assurance that the write off of arrears clearly proved as irrecoverable is the proper thing to do and is not an act calling for criticism. We agree with the Group that write-off decisions may be taken by Committee instead of by single officer.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 180,
+        "end": 342,
+        "span": "No useful purpose is secured by carrying in the books such irrecoverable arrears, which only create misleading picture of the recoverable content of these arrears"
+      },
+      {
+        "type": "Claim",
+        "start": 344,
+        "end": 429,
+        "span": "The P aon one: to do, in the circumstances, is to write off the irrecoverable demands"
+      },
+      {
+        "type": "Claim",
+        "start": 657,
+        "end": 828,
+        "span": "This fear should be removed by an assurance that the write off of arrears clearly proved as irrecoverable is the proper thing to do and is not an act calling for criticism"
+      },
+      {
+        "type": "Claim",
+        "start": 859,
+        "end": 933,
+        "span": "write-off decisions may be taken by Committee instead of by single officer"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 1
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_26",
+    "paragraph": "While the above suggestions deal with arrears which have already accumulated, it is necessary that future accumulations should be prevented by insisting on the timely completion of assessments and the avoidance of making demands out of tune with the facts of the cases involved. The Inspecting Assistant Commissioners and the Commissioners have an import- ant role to play in this regard. It should be impressed by them that over- assessment would be counted as defect indicating want of judgment and sense of proportion in the asséssing authority. They should also see to it that proper programmes of work are drawn up and adhered to, so that big cases are not left undecided for long time.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 99,
+        "end": 277,
+        "span": "future accumulations should be prevented by insisting on the timely completion of assessments and the avoidance of making demands out of tune with the facts of the cases involved"
+      },
+      {
+        "type": "Premise",
+        "start": 425,
+        "end": 547,
+        "span": "over- assessment would be counted as defect indicating want of judgment and sense of proportion in the asséssing authority"
+      },
+      {
+        "type": "Premise",
+        "start": 549,
+        "end": 690,
+        "span": "They should also see to it that proper programmes of work are drawn up and adhered to, so that big cases are not left undecided for long time"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_27",
+    "paragraph": "The existing procedure for payment of tax dues into the local treasury or at the State Bank or at the Reserve Bank of India conducting the cash business on behalf of the Government is tortuous and has been cause of annoyance to tax payers. Incidentally, it creates difficulties in reconciling the amounts actually paid into the treasury and the amounts as recorded in the departmental books. Under the present system, along with the demand notice, challans are issued in triplicate to the assessee to enable him to pay the tax into the treasury. The treasury or the State Bank of India or the Reserve Bank of India, as the case may be, acknow- ledges the receipt of the money and issues one copy of the challan to the remutter retaming two copies. The Bank or the treasury sends the original part of the chalian to the Income-tax Officer and the duplicate to the Accountant General. On receipt of these counterfoils, they are entered in Daily Collection Register in the Income-tax Office. From the Daily Collection Register they are periodically posted in the Demand and Collec- tion Register. The Daily Collection Register is sent to the treasury every month for verification of the departmental figures. There has always been difficulty in reconciling the figures as reported in the departmental books and as accounted for in the treasury. Further, as remarked by the Work- ing Group, “the present system of maintaining the Demand and Collection Register does not enable the Revenue Department to find out the total dues outstanding against an assessee or refund due to an assessee at glance of the register since arrears, current demands and collections are oe separately for each year in several folios of the Demand and Collection egister”.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 238,
+        "span": "The existing procedure for payment of tax dues into the local treasury or at the State Bank or at the Reserve Bank of India conducting the cash business on behalf of the Government is tortuous and has been cause of annoyance to tax payers"
+      },
+      {
+        "type": "Premise",
+        "start": 254,
+        "end": 390,
+        "span": "it creates difficulties in reconciling the amounts actually paid into the treasury and the amounts as recorded in the departmental books"
+      },
+      {
+        "type": "Premise",
+        "start": 1206,
+        "end": 1340,
+        "span": "There has always been difficulty in reconciling the figures as reported in the departmental books and as accounted for in the treasury"
+      },
+      {
+        "type": "Premise",
+        "start": 1387,
+        "end": 1744,
+        "span": "“the present system of maintaining the Demand and Collection Register does not enable the Revenue Department to find out the total dues outstanding against an assessee or refund due to an assessee at glance of the register since arrears, current demands and collections are oe separately for each year in several folios of the Demand and Collection egister”"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_28",
+    "paragraph": "However, the opening of personal ledger accounts for all the assessees in India all at once would be too much of burden. Further, the difficulties associated with the payment of tax into the treasury or the bank and of the reconciliation of the figures are not so great in the mofussil places as in big cities.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 9,
+        "end": 119,
+        "span": "the opening of personal ledger accounts for all the assessees in India all at once would be too much of burden"
+      },
+      {
+        "type": "Premise",
+        "start": 130,
+        "end": 309,
+        "span": "the difficulties associated with the payment of tax into the treasury or the bank and of the reconciliation of the figures are not so great in the mofussil places as in big cities"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_new_29",
+    "paragraph": "major factor in proper tax compliance is clear, unambiguous tax code, the provisions of which are not altered too often by amendments. It was hoped that when the Income-tax Act was thoroughly overhauled and new enactment viz., the Income-tax Act, 1961, replaced the Act of 1922, there would be stability in the Income-tax law for some time. However, as pointed out by the Working Group, in the years that followed the passing of the Income-tax Act in 1961, more than 400 amendments have been made creating the confusion of the type which was sought to be removed by the Act of 1961. The first step in avoiding complexity is to minimise amendments and towards this end, we recommend that",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 133,
+        "span": "major factor in proper tax compliance is clear, unambiguous tax code, the provisions of which are not altered too often by amendments"
+      },
+      {
+        "type": "Premise",
+        "start": 387,
+        "end": 581,
+        "span": "in the years that followed the passing of the Income-tax Act in 1961, more than 400 amendments have been made creating the confusion of the type which was sought to be removed by the Act of 1961"
+      },
+      {
+        "type": "Claim",
+        "start": 583,
+        "end": 646,
+        "span": "The first step in avoiding complexity is to minimise amendments"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 2
+      }
+    ]
+  }
+
+]

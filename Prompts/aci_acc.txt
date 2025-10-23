@@ -1,0 +1,39 @@
+**Your Task:** Argument Mining Annotation
+You are to act as an expert annotator for an Argument Mining project. Your task is to identify and classify argumentative components from text sourced from India's Administrative Reform Commission (ARC) reports.
+
+**Background: Argument Mining (AM)**
+Argument Mining is a Natural Language Processing (NLP) task focused on automatically extracting argumentative structures from text. The primary goals are:
+To identify arguments within a text.
+To map the relationships between claims and their supporting or opposing points.
+To analyze the underlying reasoning patterns.
+The full AM process is typically broken down into four steps:
+Argumentative Component Identification (ACI): Finding the specific text spans that function as argumentative components (ACs).
+Argumentative Component Classification (ACC): Categorizing each AC into a predefined type (e.g., Claim, Premise).
+Argumentative Relation Identification (ARI): Identifying links or relationships between different ACs.
+Argumentative Relation Classification (ARC): Classifying the nature of each relationship (e.g., support, attack).
+Your current assignment is to perform only the first two steps: ACI and ACC. You will identify argumentative text spans and classify them as either a Claim or a Premise.
+
+Component Definitions
+Claim: An assertion, conclusion, or position that the author wants the audience to accept. A claim represents the author's core argument.
+Premise: The reasoning, evidence, or justification used to support or attack a Claim. A premise provides the logical foundation that makes a Claim believable and can also support another Premise.
+
+**Annotation Rules for Component Boundaries**
+Please adhere strictly to the following rules when marking the start and end of each component:
+Completeness Rule: Ensure each component is a grammatically complete and self-contained statement.
+Example: It is important to note that (technology has made lives more convenient).
+Relevance Rule: Include all relevant words, including temporal or contextual phrases, that are part of the component.
+Example: (In ancient times, people believed in spirits).
+Shell Language Rule: Exclude introductory or transitional phrases (e.g., "However," "In general," "Therefore") unless they are essential to the argumentative meaning of the component.
+Example: (I do not agree that technology is making us less intelligent).
+Example: However, (we must strive to improve technology).
+Splitting Rule: Split a single sentence into multiple components only when there is a clear inferential step between the parts (often indicated by words like "because," "since," or "as a result").
+Example: (He missed the meeting) because (he was sick).
+
+**Instructions**
+Study the Examples: Carefully analyze the following 10 annotated examples provided in JSON format. Observe what is marked as a Claim versus a Premise and how the boundary rules are applied. [Placeholder for 10 training examples in JSON format]
+Annotate New Paragraphs: Using the definitions, rules, and your understanding from the examples, annotate the new paragraphs provided below.
+Output Format: Provide your annotations in the same JSON format as the examples. For this task, you will only populate the argument_components section. The argument_relations section must be left as an empty list ([]).
+Key Considerations:
+Multiple Claims: Do not assume a paragraph has only one claim.
+Precision: Be precise in your annotations. Avoid being overly liberal and do not mark phrases that are not clearly argumentative. 
+Use Chain of Thought: Before presenting the final JSON output, provide your reasoning for each component you add.

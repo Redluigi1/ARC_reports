@@ -1,0 +1,608 @@
+[
+  {
+    "id": "paragraph_139",
+    "paragraph": "Unfortunately, the institution of Programme Advisers, though well conceived, has not worked in the manner as originally intended. There have been several reasons for this. There has been a very high turn-over of officers occupying this position. Since 1952, 18 persons have worked as Programme Advisers and many of them hardly for two years. Sometimes, the position of Programme Advisers has been used as a stop-gap arrangement. Not infrequently officers have tended to leave these posts as soon as they were able to get equivalent or higher assignments in an administrative department or Ministry. The original intention that the Programme Advisers would tour the States under their charge for about 15 days in a month has not also been borne out in practice.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 15,
+        "end": 128,
+        "span": "the institution of Programme Advisers, though well conceived, has not worked in the manner as originally intended"
+      },
+      {
+        "type": "Premise",
+        "start": 172,
+        "end": 245,
+        "span": "There has been a very high turn-over of officers occupying this position."
+      },
+      {
+        "type": "Premise",
+        "start": 446,
+        "end": 597,
+        "span": "officers have tended to leave these posts as soon as they were able to get equivalent or higher assignments in an administrative department or Ministry"
+      },
+      {
+        "type": "Premise",
+        "start": 599,
+        "end": 759,
+        "span": "The original intention that the Programme Advisers would tour the States under their charge for about 15 days in a month has not also been borne out in practice"
+      },
+      {
+        "type": "Premise",
+        "start": 246,
+        "end": 340,
+        "span": "Since 1952, 18 persons have worked as Programme Advisers and many of them hardly for two years"
+      },
+      {
+        "type": "Premise",
+        "start": 342,
+        "end": 427,
+        "span": "Sometimes, the position of Programme Advisers has been used as a stop-gap arrangement"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 5,
+        "tail": 1
+      }
+    ]
+  },
+  
+  {
+    "id": "paragraph_67",
+    "paragraph": "The existing arrangements in the Ministries for attending to work connected with planning are far from satisfactory. As we expect the Ministries to assume the responsibility of detailed planning within their sectors, it is necessary that work of planning in each Ministry is looked after by a separate cell specifically constituted for the purpose.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 115,
+        "span": "The existing arrangements in the Ministries for attending to work connected with planning are far from satisfactory"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_155",
+    "paragraph": "The existing arrangements in the Planning Commission for this purpose are inadequate. The Commission created a separate Progress Unit in 1959, which was placed under the charge of a Director. However, this Unit was made a part of the Plan Coordination Section of the Planning Commission. As the Director of the Progress Unit had also to function as the Director of the Plan Coordination Section, the work of Progress reporting failed to receive the attention it deserved. Furthermore, there are no arrangements at present for regular flow of information. The data for the purpose of progress reports are obtained ad hoc from the Central Ministries and the State Governments. On the basis of such data and the information collected from administrative reports, a few periodical progress reports have been brought out.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 84,
+        "span": "The existing arrangements in the Planning Commission for this purpose are inadequate"
+      },
+      {
+        "type": "Premise",
+        "start": 288,
+        "end": 470,
+        "span": "As the Director of the Progress Unit had also to function as the Director of the Plan Coordination Section, the work of Progress reporting failed to receive the attention it deserved"
+      },
+      {
+        "type": "Premise",
+        "start": 555,
+        "end": 673,
+        "span": "The data for the purpose of progress reports are obtained ad hoc from the Central Ministries and the State Governments"
+      },
+      {
+        "type": "Claim",
+        "start": 485,
+        "end": 553,
+        "span": "there are no arrangements at present for regular flow of information"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 3
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_75",
+    "paragraph": "The bodies created by the Government for consultation with the private sector, such as the Central Advisory Council on Industries and the various Development Councils, have not helped much in planning for the industrial sector. The Central Advisory Council is too large a body and can hardly be expected to make any significant contribution to the planning process. At best it can only provide a forum for a general discussion on plan policies and programs and might be used for this purpose. The Development Councils, however, can be made to serve as a useful instrument of industrial planning. Unfortunately, these have been used mostly as a platform where the private sector industries can air their grievances. For the purpose of development planning, these Councils have generally been ineffective.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 226,
+        "span": "The bodies created by the Government for consultation with the private sector, such as the Central Advisory Council on Industries and the various Development Councils, have not helped much in planning for the industrial sector"
+      },
+      {
+        "type": "Premise",
+        "start": 228,
+        "end": 364,
+        "span": "The Central Advisory Council is too large a body and can hardly be expected to make any significant contribution to the planning process"
+      },
+      {
+        "type": "Claim",
+        "start": 493,
+        "end": 594,
+        "span": "The Development Councils, however, can be made to serve as a useful instrument of industrial planning"
+      },
+      {
+        "type": "Claim",
+        "start": 715,
+        "end": 802,
+        "span": "For the purpose of development planning, these Councils have generally been ineffective"
+      },
+      {
+        "type": "Premise",
+        "start": 611,
+        "end": 713,
+        "span": "these have been used mostly as a platform where the private sector industries can air their grievances"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "attacks",
+        "head": 4,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_41",
+    "paragraph": "While psychological factors leading to over-estimation of expenditure may be cured through a reorientation of outlook, improvement in managerial technique should help in reducing, if not eliminating, large shortfalls from the expected levels of expenditure on projects. Such improvements will have a two-fold effect. The budget forecast will be more accurate; and the performance will be so controlled that it will approximate to the targets originally set. In the case of governmental schemes in general, a system of forward-looking or ‘perspective’ budget should be attempted for each service and activity—whether new or already existing—wherein requirements of manpower and materials for the next few years should be ascertained in advance. A budget so framed, when reviewed every year, will facilitate the precise formulation of the financial requirements of each year. During the course of construction of projects, systematic cash-flow statements should be prepared, and in this connection, modern control techniques like PERT should be made use of. After the construction stage, it will be necessary to install an operations budget covering production, sales, manpower, etc. in each project, so that the future needs could be adequately foreseen, and necessary administrative action taken in time.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 268,
+        "span": "While psychological factors leading to over-estimation of expenditure may be cured through a reorientation of outlook, improvement in managerial technique should help in reducing, if not eliminating, large shortfalls from the expected levels of expenditure on projects"
+      },
+      {
+        "type": "Premise",
+        "start": 317,
+        "end": 358,
+        "span": "The budget forecast will be more accurate"
+      },
+      {
+        "type": "Premise",
+        "start": 364,
+        "end": 456,
+        "span": "the performance will be so controlled that it will approximate to the targets originally set"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_93",
+    "paragraph": "The following criticisms have been made against the system of Centrally sponsored schemes:\n(a) Distortion of States' priorities caused by the existence of a pattern for Central assistance is accentuated in the case of Centrally sponsored schemes because reappropriation of funds from these schemes to others is not permitted as in the case of Centrally aided schemes.\n(b) While the criteria mentioned in paragraph 70, for determining whether a scheme should be Centrally sponsored are unexceptionable, in actual practice, a large part of the outlay on the Centrally sponsored schemes does not conform to these criteria. The States nevertheless are made to accept these schemes because the financial assistance offered by the Centre is not counted against the State Plan.\nThe details of the Centrally sponsored schemes are often not worked out by the Central Ministries until the Five Year Plan is far advanced. This leads to shortfalls.\nState Governments at the time of the preparation of their budgets are not aware of the Central assistance that will be forthcoming for the schemes because they are intimated earliest in June every year. This prevents the States from planning properly.\nAs the Centre takes the responsibility for scrutiny of the schemes, they are not subject to careful scrutiny by the State. The Centre, though responsible for the scrutiny, does not find time to do it in an adequate manner, with the result the schemes suffer from inadequate scrutiny.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 95,
+        "end": 245,
+        "span": "Distortion of States' priorities caused by the existence of a pattern for Central assistance is accentuated in the case of Centrally sponsored schemes"
+      },
+      {
+        "type": "Premise",
+        "start": 254,
+        "end": 366,
+        "span": "reappropriation of funds from these schemes to others is not permitted as in the case of Centrally aided schemes"
+      },
+      {
+        "type": "Claim",
+        "start": 1428,
+        "end": 1471,
+        "span": "the schemes suffer from inadequate scrutiny"
+      },
+      {
+        "type": "Premise",
+        "start": 937,
+        "end": 1138,
+        "span": "State Governments at the time of the preparation of their budgets are not aware of the Central assistance that will be forthcoming for the schemes because they are intimated earliest in June every year"
+      },
+      {
+        "type": "Claim",
+        "start": 1140,
+        "end": 1187,
+        "span": "This prevents the States from planning properly"
+      },
+      {
+        "type": "Premise",
+        "start": 1189,
+        "end": 1310,
+        "span": "As the Centre takes the responsibility for scrutiny of the schemes, they are not subject to careful scrutiny by the State"
+      },
+      {
+        "type": "Premise",
+        "start": 1312,
+        "end": 1410,
+        "span": "The Centre, though responsible for the scrutiny, does not find time to do it in an adequate manner"
+      },
+      {
+        "type": "Claim",
+        "start": 14,
+        "end": 89,
+        "span": "criticisms have been made against the system of Centrally sponsored schemes"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 0,
+        "tail": 7
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 4
+      },
+      {
+        "type": "supports",
+        "head": 5,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 6,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 4
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 7
+      }
+    ]
+  },
+  {
+    "id": "paragraph_8",
+    "paragraph": "To consider the lines on which the budgetary system should be reformed so that it may fulfill the extended role envisaged for it, it is necessary first to have a look at that system as it is now in operation.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 207,
+        "span": "To consider the lines on which the budgetary system should be reformed so that it may fulfill the extended role envisaged for it, it is necessary first to have a look at that system as it is now in operation"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_129",
+    "paragraph": "Recruitment of personnel for the Planning Commission is conditioned by certain needs peculiar to the planning process. National planning as a governmental function is of post-Independence origin. It was therefore quite natural that to begin with the planning positions were manned largely by persons with a predominantly administrative background. Planning involves a coordinated and forward-looking approach. This requires that the personnel engaged in planning work, especially those at higher levels, possess not only knowledge and practical experience in their respective areas of specialization but also the capacity to perceive the interrelationships among different sectors of the economy in the context of the larger Plan objectives. They have to be persons with imagination, creativity, and vision. This highly intellectual type of work calls for abilities different from those needed to run the day-to-day administration.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 117,
+        "span": "Recruitment of personnel for the Planning Commission is conditioned by certain needs peculiar to the planning process"
+      },
+      {
+        "type": "Premise",
+        "start": 410,
+        "end": 740,
+        "span": "This requires that the personnel engaged in planning work, especially those at higher levels, possess not only knowledge and practical experience in their respective areas of specialization but also the capacity to perceive the interrelationships among different sectors of the economy in the context of the larger Plan objectives"
+      },
+      {
+        "type": "Premise",
+        "start": 348,
+        "end": 408,
+        "span": "Planning involves a coordinated and forward-looking approach"
+      },
+      {
+        "type": "Premise",
+        "start": 742,
+        "end": 806,
+        "span": "They have to be persons with imagination, creativity, and vision"
+      },
+      {
+        "type": "Premise",
+        "start": 808,
+        "end": 930,
+        "span": "This highly intellectual type of work calls for abilities different from those needed to run the day-to-day administration"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 3
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 2
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 4
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_141",
+    "paragraph": "It is sometimes suggested that the institution of Programme Advisers should be scrapped, and that each of the Members of the Planning Commission should be made responsible for looking after the plans of a specified number of States. However, there are difficulties in adopting such a course. Each Member is already invested with an all-India jurisdiction in respect of specified subjects. If he were also given a territorial jurisdiction over all the subjects for certain States, there could arise tensions and conflicts between Members—one having a territorial jurisdiction over a subject and the other, an all-India jurisdiction. Furthermore, their functional responsibilities as individual Members and their joint responsibility as a Commission would leave them very little time for the type of detailed work the Programme Advisers are expected to do.",
+    "components": [
+      {
+        "type": "Premise",
+        "start": 389,
+        "end": 630,
+        "span": "If he were also given a territorial jurisdiction over all the subjects for certain States, there could arise tensions and conflicts between Members—one having a territorial jurisdiction over a subject and the other, an all-India jurisdiction"
+      },
+      {
+        "type": "Premise",
+        "start": 645,
+        "end": 853,
+        "span": "their functional responsibilities as individual Members and their joint responsibility as a Commission would leave them very little time for the type of detailed work the Programme Advisers are expected to do"
+      },
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 231,
+        "span": "It is sometimes suggested that the institution of Programme Advisers should be scrapped, and that each of the Members of the Planning Commission should be made responsible for looking after the plans of a specified number of States"
+      }
+    ],
+    "relations": [
+      {
+        "type": "attacks",
+        "head": 0,
+        "tail": 2
+      },
+      {
+        "type": "attacks",
+        "head": 1,
+        "tail": 2
+      }
+    ]
+  },
+  {
+    "id": "paragraph_110",
+    "paragraph": "The Planning Commission's officers are currently attending meetings of committees such as the Licensing Committees of the Ministry of Industrial Development. It is argued that attending these meetings allows Commission's officials to familiarize themselves with how the industrial policies recommended by them are being implemented in practice. This supposedly enables the Commission to bring to the attention of the relevant authorities any potential misdirection in the policies being pursued by the executive authorities. However, we are not convinced by this argument. It should not be the responsibility of the Planning Commission to supervise the activities of the executive authorities. After the Commission has recommended appropriate policies and the Government has approved them, the responsibility for their implementation should be solely on the executive authorities. The Planning Commission should not be involved in implementation and should also ensure no impression is given that it is getting involved. All that is necessary is for the Commission to continuously be supplied with all the relevant information regarding the progress in the implementation of Plan policies and programs.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 573,
+        "end": 692,
+        "span": "It should not be the responsibility of the Planning Commission to supervise the activities of the executive authorities"
+      },
+      {
+        "type": "Premise",
+        "start": 694,
+        "end": 879,
+        "span": "After the Commission has recommended appropriate policies and the Government has approved them, the responsibility for their implementation should be solely on the executive authorities"
+      },
+      {
+        "type": "Premise",
+        "start": 1021,
+        "end": 1201,
+        "span": "All that is necessary is for the Commission to continuously be supplied with all the relevant information regarding the progress in the implementation of Plan policies and programs"
+      },
+      {
+        "type": "Premise",
+        "start": 345,
+        "end": 523,
+        "span": "This supposedly enables the Commission to bring to the attention of the relevant authorities any potential misdirection in the policies being pursued by the executive authorities"
+      },
+      {
+        "type": "Premise",
+        "start": 158,
+        "end": 343,
+        "span": "It is argued that attending these meetings allows Commission's officials to familiarize themselves with how the industrial policies recommended by them are being implemented in practice"
+      },
+      {
+        "type": "Premise",
+        "start": 0,
+        "end": 156,
+        "span": "The Planning Commission's officers are currently attending meetings of committees such as the Licensing Committees of the Ministry of Industrial Development"
+      },
+      {
+        "type": "Claim",
+        "start": 881,
+        "end": 1019,
+        "span": "The Planning Commission should not be involved in implementation and should also ensure no impression is given that it is getting involved"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 5,
+        "tail": 4
+      },
+      {
+        "type": "supports",
+        "head": 4,
+        "tail": 3
+      },
+      {
+        "type": "attacks",
+        "head": 3,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 6,
+        "tail": 0
+      }
+    ]
+  },
+  {
+    "id": "paragraph_145",
+    "paragraph": "The Planning Boards should have their own secretariats to help them in the adequate discharge of these functions. The State Plans largely consist of investment in the fields of agriculture, irrigation, power, and social services. The plan formulation wing of the State Planning Boards should, therefore, generally comprise three sectoral units—one for the development of agriculture and allied areas including irrigation; the second to deal with power and also with industry and transport to the extent to which each State is concerned with these two latter subjects; and the third for social services. In addition, it would be necessary to have a strong evaluation unit. This should be the normal organizational pattern of the State Planning Boards. Certain variations in the structure might, of course, be necessary in the light of the special requirements of individual States.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 112,
+        "span": "The Planning Boards should have their own secretariats to help them in the adequate discharge of these functions"
+      },
+      {
+        "type": "Claim",
+        "start": 230,
+        "end": 601,
+        "span": "The plan formulation wing of the State Planning Boards should, therefore, generally comprise three sectoral units—one for the development of agriculture and allied areas including irrigation; the second to deal with power and also with industry and transport to the extent to which each State is concerned with these two latter subjects; and the third for social services"
+      },
+      {
+        "type": "Premise",
+        "start": 114,
+        "end": 228,
+        "span": "The State Plans largely consist of investment in the fields of agriculture, irrigation, power, and social services"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 1
+      },
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      }
+    ]
+  },
+  
+  {
+    "id": "paragraph_170",
+    "paragraph": "Evaluation work in areas under the jurisdiction of the States should primarily be conducted by the State Planning Boards. The existing arrangements for progress reporting and appraisal of Plan programmes vary significantly from State to State. Some States have some form of evaluation arrangement in their Planning Departments or Bureau of Economics and Statistics, but these are not properly organized. Generally speaking, it is only the Community Development sector that has been systematically reported upon and reviewed. It is important that evaluation in the States also extends to most of the sectors of the State Plan, with the possible exception of power and large industries which will be handled by the Planning Commission. An Evaluation Unit should be established in each State Planning Board as an integral part of it to meet the need for independent evaluation of the development programmes of the State. The Evaluation report should be presented before the State Legislature.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 0,
+        "end": 120,
+        "span": "Evaluation work in areas under the jurisdiction of the States should primarily be conducted by the State Planning Boards"
+      }
+    ],
+    "relations": []
+  },
+  {
+    "id": "paragraph_97",
+    "paragraph": "A preliminary step to be taken before allocating the funds in accordance with the procedure described above is to determine which schemes should be financed wholly or partly through loans. One view is to confine the loans only to \"productive\" schemes. If the term \"productive\" is to be construed in a narrow commercial sense, only a few, if any, of the schemes will qualify for loan assistance. Large-scale schemes like irrigation projects may not pass the test of commercial returns though their value for the general social and economic welfare of the State is beyond question. Obviously, it would be wrong to deny loans for financing such projects. Again, some projects described above as being composite in nature, involve the creation of tangible assets. A loan assistance in such cases is well worthwhile. However, on the question of projects which should qualify for loan assistance, it is not necessary to be rigid or to give an answer. Nor do we propose to deal with the terms on which loans for various purposes should be given. These are matters for decision by the Central Government in consultation with the Planning Commission. What we would like to emphasise is, however, that loans will have to be tied to specific schemes and where a scheme is of a composite nature, the loan assistance for the capital element should not be diverted to the revenue element thereof.",
+    "components": [],
+    "relations": []
+  },
+  {
+    "id": "paragraph_130",
+    "paragraph": "Being the apex body at the national level, the Planning Commission is, more than any other organization, in need of persons who have gained maturity in analytical thinking. Selections for top appointments in the Commission have to be made with great care. Recruitment through the Union Public Service Commission ensures objectivity and impartiality; but it suffers from some drawbacks. First, recruitment through the U.P.S.C is necessarily a time-consuming process. Secondly, persons of proved merit already holding senior positions do not like to apply for posts advertised by the Public Service Commission and go through the usual procedure of a formal interview by the Commission. Special efforts will therefore have to be made to locate suitable talent wherever it may be found. The Planning Commission should be constantly on the lookout for the best available persons. For this purpose, it should prepare and maintain a standing panel of officers qualified for employment in the Commission. Experience is as important as high intellectual ability. For the purpose of inclusion in the panel, a minimum service, say, of ten years, as a senior officer at or above the level of a departmental head in the State or at the corresponding level in the Central Government should be insisted upon. A similar panel should be maintained in respect of persons working in the private and public sector establishments and in other walks of life. Selections for these panels should be made by a specially constituted committee which should include the Chairman of the Union Public Service Commission, the Chairman of the University Grants Commission, the Deputy Chairman of the Planning Commission, the President of the Federation of the Indian Chambers of Commerce and Industry, and wherever necessary, an eminent expert may also be co-opted to advise the committee.",
+    "components": [
+      {
+        "type": "Claim",
+        "start": 256,
+        "end": 384,
+        "span": "Recruitment through the Union Public Service Commission ensures objectivity and impartiality; but it suffers from some drawbacks"
+      },
+      {
+        "type": "Premise",
+        "start": 393,
+        "end": 464,
+        "span": "recruitment through the U.P.S.C is necessarily a time-consuming process"
+      },
+      {
+        "type": "Premise",
+        "start": 476,
+        "end": 781,
+        "span": "persons of proved merit already holding senior positions do not like to apply for posts advertised by the Public Service Commission and go through the usual procedure of a formal interview by the Commission. Special efforts will therefore have to be made to locate suitable talent wherever it may be found"
+      },
+      {
+        "type": "Premise",
+        "start": 783,
+        "end": 995,
+        "span": "The Planning Commission should be constantly on the lookout for the best available persons. For this purpose, it should prepare and maintain a standing panel of officers qualified for employment in the Commission"
+      }
+    ],
+    "relations": [
+      {
+        "type": "supports",
+        "head": 1,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 2,
+        "tail": 0
+      },
+      {
+        "type": "supports",
+        "head": 3,
+        "tail": 0
+      }
+    ]
+  }
+  
+]
