@@ -51,7 +51,7 @@ python val.py 444_ARC_full_extension/train.json
 
 -----
 
-## ⚙️ Configuration
+##  Configuration
 
 All training, evaluation, and model parameters are defined in the **`config_arc.ini`** file.
 
