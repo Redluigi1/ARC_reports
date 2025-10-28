@@ -76,7 +76,7 @@ Ensure your project follows this structure for the scripts to work correctly.
 
 -----
 
-## ⚙️ Data Preparation Pipeline
+##  Data Preparation Pipeline
 
 This is a three-step process. **You must run these scripts sequentially.**
 
